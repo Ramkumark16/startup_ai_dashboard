@@ -1,0 +1,501 @@
+name,sector,funding_amount,founded_year,location,country,investors,num_investors,stage,team_size,revenue_growth,success_probability
+GreenForge,ecommerce,5857000.0,2018,Montreal,Canada,"Lux Capital, Bessemer Venture Partners, SoftBank Vision Fund, Kleiner Perkins, Benchmark, GV (Google Ventures), Ribbit Capital",7,series_b,84,33.8,40.9
+ZenWorks,edtech,2482000.0,2020,Shenzhen,China,"Greylock Partners, Y Combinator, Ribbit Capital",3,series_a,24,59.5,23.6
+SwiftMind,edtech,6330000.0,2022,Vancouver,Canada,"General Catalyst, Greylock Partners, Techstars, Accel Partners, Lightspeed Venture Partners, SOSV",6,series_b,33,24.5,42.2
+FinHealth,healthtech,6527000.0,2023,Chicago,United States,"GV (Google Ventures), Bessemer Venture Partners, Social Capital, Insight Partners, Khosla Ventures, First Round Capital, Accel Partners",7,series_b,146,14.9,41.8
+ScoutLabs,healthtech,2304000.0,2018,San Francisco,United States,"Spark Capital, Index Ventures",2,seed,18,93.3,31.9
+EduFlow,biotech,66348000.0,2015,Atlanta,United States,"Index Ventures, Plug and Play, General Catalyst, Greylock Partners",4,series_c,283,58.9,66.5
+DeepSense,fintech,1033000.0,2019,Singapore,Singapore,"Coatue Management, Index Ventures, Techstars, SoftBank Vision Fund",4,series_a,37,95.2,32.4
+Gridify,saas,4024000.0,2019,Manchester,United Kingdom,"Lightspeed Venture Partners, Bessemer Venture Partners, General Catalyst",3,series_a,12,59.3,21.3
+Bioco,biotech,14000.0,2022,Los Angeles,United States,"Social Capital, Plug and Play, Founders Fund, Lux Capital",4,seed,5,61.3,15.0
+PrimeCloud,saas,1733301000.0,2017,Singapore,Singapore,"Lux Capital, Tiger Global, SoftBank Vision Fund, Y Combinator, 500 Startups, Andreessen Horowitz, Battery Ventures, General Catalyst, Lightspeed Venture Partners, Founders Fund, Khosla Ventures, Union Square Ventures, Coatue Management, Kleiner Perkins",14,ipo,4680,91.6,100.0
+Coreify,ecommerce,28702000.0,2022,Jerusalem,Israel,"Kleiner Perkins, Lightspeed Venture Partners, SOSV, Insight Partners, SoftBank Vision Fund, Accel Partners",6,series_c,473,50.2,66.9
+BluePay,ai_ml,2103000.0,2019,Singapore,Singapore,"Founders Fund, Khosla Ventures, Sequoia Capital, Tiger Global, Lightspeed Venture Partners, Benchmark",6,series_a,43,12.6,32.6
+Emberco,fintech,1214000.0,2014,Pune,India,"DST Global, GV (Google Ventures), Insight Partners",3,series_a,48,23.9,41.3
+AeroOS,edtech,65421000.0,2020,Singapore,Singapore,"500 Startups, Battery Ventures, Khosla Ventures, Social Capital, Kleiner Perkins, Tiger Global, First Round Capital",7,series_c,241,58.3,67.4
+DawnBio,fintech,8036000.0,2019,Edinburgh,United Kingdom,"Founders Fund, Techstars, 500 Startups, Kleiner Perkins, Spark Capital, Index Ventures",6,series_b,148,54.8,44.9
+NovaSense,fintech,176751000.0,2021,Sydney,Australia,"Union Square Ventures, Insight Partners, Lightspeed Venture Partners, Lux Capital, Y Combinator, Plug and Play",6,series_c,422,60.7,68.1
+CloudBase,biotech,2047000.0,2019,Abu Dhabi,UAE,"Y Combinator, Founders Fund, Index Ventures, General Catalyst",4,series_a,38,64.3,23.5
+NeoBio,edtech,19774000.0,2020,Tokyo,Japan,"Insight Partners, Accel Partners, Tiger Global",3,series_a,23,70.7,37.7
+EcoOS,saas,749000.0,2011,Singapore,Singapore,"Coatue Management, Spark Capital, Lux Capital, Tiger Global",4,series_a,14,158.7,41.9
+PulseForge,ai_ml,2601000.0,2016,Bristol,United Kingdom,"Battery Ventures, Khosla Ventures",2,series_a,37,-43.5,36.4
+ArcForge,saas,60000.0,2012,Waterloo,Canada,"GV (Google Ventures), Coatue Management",2,seed,19,58.6,10.9
+HelixHub,cleantech,2871000.0,2014,Seattle,United States,"Techstars, Founders Fund, 500 Startups",3,seed,13,-3.7,11.5
+PathUp,fintech,8089000.0,2014,Chicago,United States,"Index Ventures, Union Square Ventures, First Round Capital, Greylock Partners",4,seed,5,48.5,18.0
+SmartBio,healthtech,3058000.0,2023,Boston,United States,"Andreessen Horowitz, General Catalyst, GV (Google Ventures), Spark Capital, Insight Partners, Y Combinator",6,series_a,26,-10.6,22.8
+IonX,healthtech,688000.0,2015,Delhi,India,Kleiner Perkins,1,seed,5,168.5,10.1
+ZenMind,healthtech,19871000.0,2016,San Francisco,United States,"Insight Partners, Techstars, General Catalyst, Accel Partners",4,series_a,20,69.7,36.2
+QuarkSolutions,saas,3787000.0,2022,Edinburgh,United Kingdom,Founders Fund,1,seed,5,-41.5,15.2
+EmberStack,fintech,95829000.0,2015,Osaka,Japan,"SoftBank Vision Fund, NEA, Lux Capital, Union Square Ventures, Benchmark, 500 Startups, Kleiner Perkins, Lightspeed Venture Partners",8,series_c,93,70.4,56.1
+EcoLabs,fintech,232000.0,2018,Singapore,Singapore,"Ribbit Capital, SOSV, First Round Capital",3,seed,15,81.9,22.6
+AtlasCloud,ai_ml,807000.0,2014,Toronto,Canada,General Catalyst,1,seed,7,83.4,16.9
+SageX,ecommerce,11741000.0,2011,São Paulo,Brazil,"Battery Ventures, 500 Startups, Social Capital, Plug and Play, Techstars",5,series_a,49,68.2,28.9
+VertexForge,fintech,4625000.0,2015,Shanghai,China,"Coatue Management, Index Ventures, Bessemer Venture Partners",3,series_a,11,162.8,21.6
+Quantumio,cleantech,75000.0,2017,London,United Kingdom,"Accel Partners, Index Ventures, SoftBank Vision Fund",3,seed,16,45.2,19.4
+ForgeCloud,edtech,17803000.0,2024,Vancouver,Canada,"Lightspeed Venture Partners, Lux Capital, GV (Google Ventures)",3,series_b,121,32.1,53.6
+WaveSolutions,fintech,761760000.0,2018,Lyon,France,"General Catalyst, Tiger Global, Techstars, Lux Capital, Plug and Play, Benchmark, SoftBank Vision Fund, Greylock Partners, Andreessen Horowitz, Coatue Management",10,ipo,4300,88.8,92.9
+QuarkSpace,saas,192000.0,2023,Osaka,Japan,"Khosla Ventures, Lux Capital, General Catalyst, Accel Partners",4,seed,16,-17.3,19.8
+Brightio,fintech,641000.0,2018,Waterloo,Canada,"Benchmark, Techstars, Plug and Play, Khosla Ventures, Accel Partners, Index Ventures",6,series_a,10,24.2,23.3
+TerraOS,fintech,983000.0,2019,Osaka,Japan,"Lux Capital, Sequoia Capital, 500 Startups",3,series_a,42,25.9,39.9
+FinNet,fintech,250061000.0,2022,Chicago,United States,"Ribbit Capital, Bessemer Venture Partners, Andreessen Horowitz, SOSV, Lux Capital, Insight Partners, Founders Fund, True Ventures",8,series_c,295,29.8,62.9
+BrightLabs,cleantech,6027000.0,2017,Jakarta,Indonesia,"DST Global, Founders Fund, Union Square Ventures, Lux Capital",4,series_b,77,-28.2,54.5
+LinkHub,biotech,10805000.0,2017,Bristol,United Kingdom,"Y Combinator, Bessemer Venture Partners, Index Ventures, Khosla Ventures, Social Capital",5,series_a,42,15.3,28.6
+SwiftSpace,edtech,9817000.0,2018,Delhi,India,"Union Square Ventures, Bessemer Venture Partners, Y Combinator, Accel Partners",4,series_a,49,57.3,29.1
+RelaySolutions,ai_ml,894000.0,2024,Los Angeles,United States,Union Square Ventures,1,seed,12,20.1,32.6
+SageNet,fintech,3280000.0,2019,Atlanta,United States,"Bessemer Venture Partners, General Catalyst, Sequoia Capital",3,series_a,56,121.0,27.0
+CrestSpace,saas,18892000.0,2017,Frankfurt,Germany,"Y Combinator, Bessemer Venture Partners, Andreessen Horowitz, GV (Google Ventures), Battery Ventures, Union Square Ventures, Benchmark",7,series_b,107,16.0,51.9
+Scoutco,saas,516000.0,2021,Singapore,Singapore,"Coatue Management, SOSV, Lightspeed Venture Partners",3,seed,10,84.6,24.4
+GridHealth,edtech,21000.0,2016,Haifa,Israel,"True Ventures, Khosla Ventures, Founders Fund",3,seed,13,-22.7,10.5
+HaloLogic,fintech,52000.0,2024,Dubai,UAE,"Social Capital, SOSV, GV (Google Ventures), Kleiner Perkins",4,seed,16,24.2,17.1
+BioHub,ai_ml,1931000.0,2022,Edinburgh,United Kingdom,"Plug and Play, Greylock Partners, SOSV, Benchmark",4,series_a,13,98.3,29.1
+SmartSpace,biotech,603000.0,2020,Hangzhou,China,"General Catalyst, First Round Capital, Tiger Global",3,seed,13,-24.1,15.7
+SageHealth,healthtech,2473000.0,2021,Los Angeles,United States,"Bessemer Venture Partners, GV (Google Ventures), Tiger Global, SoftBank Vision Fund, SOSV, Lightspeed Venture Partners",6,series_a,50,-12.3,35.3
+ScoutPay,fintech,2960000.0,2022,Gothenburg,Sweden,"Lightspeed Venture Partners, Spark Capital, Accel Partners, Khosla Ventures",4,series_b,34,19.7,40.7
+CrestWorks,ecommerce,19434000.0,2021,Manchester,United Kingdom,"Founders Fund, SOSV, Sequoia Capital, General Catalyst",4,series_b,140,4.6,62.1
+MetaBio,ai_ml,50000.0,2016,Edinburgh,United Kingdom,"Khosla Ventures, Andreessen Horowitz, Techstars, First Round Capital",4,seed,3,21.6,11.4
+Finly,saas,7217000.0,2013,Singapore,Singapore,"General Catalyst, Kleiner Perkins, Greylock Partners, Ribbit Capital, Plug and Play, Bessemer Venture Partners",6,series_a,49,111.8,29.7
+MetaSpace,saas,709836000.0,2018,Cambridge,United Kingdom,"General Catalyst, Andreessen Horowitz, Founders Fund, True Ventures, Kleiner Perkins, Greylock Partners, Spark Capital",7,ipo,1282,63.8,83.7
+UltraOS,cleantech,11771000.0,2024,Los Angeles,United States,"Y Combinator, SoftBank Vision Fund, Khosla Ventures, NEA, Tiger Global, Benchmark",6,series_a,26,82.4,25.6
+DawnBase,saas,609000.0,2017,Tokyo,Japan,"Techstars, Founders Fund, Insight Partners, Benchmark, Union Square Ventures, Coatue Management",6,series_a,17,-50.0,29.8
+SolHealth,fintech,54000.0,2023,Singapore,Singapore,General Catalyst,1,seed,15,46.9,18.1
+PulseLabs,healthtech,199000.0,2022,Gothenburg,Sweden,"Ribbit Capital, Battery Ventures, General Catalyst",3,seed,3,32.9,10.8
+Finio,healthtech,318000.0,2016,Delhi,India,"First Round Capital, Social Capital, Techstars, Greylock Partners",4,seed,13,-31.9,19.2
+GridPay,cleantech,919000.0,2020,Barcelona,Spain,"Plug and Play, Tiger Global, Index Ventures",3,series_a,22,37.9,24.0
+Hyperco,ai_ml,2889000.0,2024,Berlin,Germany,"True Ventures, Founders Fund, Social Capital, Battery Ventures",4,series_a,50,101.3,34.3
+Ionly,saas,1908000.0,2018,Cambridge,United Kingdom,Coatue Management,1,seed,2,21.1,6.9
+AtlasX,edtech,2130000.0,2016,Denver,United States,"Khosla Ventures, Index Ventures, Lightspeed Venture Partners, Tiger Global, True Ventures, GV (Google Ventures)",6,series_a,16,79.7,26.2
+RedForge,cleantech,5980000.0,2018,Jerusalem,Israel,"Benchmark, Andreessen Horowitz, Index Ventures",3,series_b,85,-6.5,43.7
+AtlasPay,cleantech,313000.0,2022,Sydney,Australia,Andreessen Horowitz,1,seed,12,-50.0,10.7
+HyperSolutions,fintech,6042000.0,2020,Singapore,Singapore,"True Ventures, Accel Partners",2,series_a,20,31.6,39.3
+ForgeFlow,healthtech,180000.0,2021,Munich,Germany,"Bessemer Venture Partners, Techstars, 500 Startups",3,seed,3,111.7,12.6
+RedAI,fintech,50000.0,2013,Dublin,Ireland,"Spark Capital, Techstars",2,seed,11,44.9,14.8
+IonCloud,fintech,695000.0,2019,Edinburgh,United Kingdom,Techstars,1,seed,11,14.6,12.6
+Pixelco,ecommerce,1453000.0,2019,Hyderabad,India,"Khosla Ventures, Plug and Play",2,seed,10,37.4,11.3
+EdgeFi,fintech,187000.0,2016,Manchester,United Kingdom,"Founders Fund, Lightspeed Venture Partners, Khosla Ventures",3,seed,9,-8.0,14.2
+GridLabs,fintech,871000.0,2012,Osaka,Japan,"Accel Partners, Social Capital, Kleiner Perkins",3,seed,14,33.2,14.9
+PixelForge,saas,916000.0,2014,Frankfurt,Germany,"General Catalyst, Khosla Ventures, Social Capital",3,seed,4,93.5,26.4
+SwiftSolutions,fintech,45000.0,2019,Frankfurt,Germany,"Tiger Global, Andreessen Horowitz, Index Ventures, Spark Capital",4,seed,5,-30.2,9.1
+LinkLabs,saas,62612000.0,2015,Chennai,India,"SOSV, Spark Capital, Khosla Ventures, Bessemer Venture Partners, Insight Partners, GV (Google Ventures), 500 Startups",7,series_b,31,-36.3,44.9
+QuarkAnalytics,ai_ml,991000.0,2024,Miami,United States,"Spark Capital, Lux Capital, Y Combinator, General Catalyst, Union Square Ventures",5,series_a,42,73.5,43.0
+AtlasUp,saas,1210000.0,2018,Singapore,Singapore,"Andreessen Horowitz, Lightspeed Venture Partners, Sequoia Capital",3,series_a,57,102.2,25.2
+TerraSolutions,healthtech,151000.0,2024,San Francisco,United States,"SoftBank Vision Fund, Plug and Play, Accel Partners",3,seed,13,54.3,9.8
+DataHub,healthtech,60003000.0,2019,Los Angeles,United States,"SoftBank Vision Fund, Y Combinator, First Round Capital, Techstars, Benchmark",5,series_c,83,70.9,69.6
+Apexify,edtech,664000.0,2017,Bangalore,India,"GV (Google Ventures), Tiger Global, Lightspeed Venture Partners, NEA",4,seed,5,-36.3,17.3
+FluxHub,ai_ml,7449000.0,2016,Cambridge,United Kingdom,"Andreessen Horowitz, Union Square Ventures, Greylock Partners, DST Global, Lightspeed Venture Partners",5,series_a,46,7.4,53.2
+Crestify,biotech,14612000.0,2010,Berlin,Germany,"Founders Fund, Battery Ventures",2,series_a,19,79.2,25.5
+HaloFi,edtech,20000.0,2015,São Paulo,Brazil,"Battery Ventures, Y Combinator, True Ventures, SOSV",4,seed,2,72.1,9.0
+Orbitify,ai_ml,137000.0,2021,Hyderabad,India,"Coatue Management, NEA, SoftBank Vision Fund, True Ventures",4,seed,17,16.1,10.0
+VertexSpace,ai_ml,8639000.0,2019,Shenzhen,China,"Index Ventures, Battery Ventures, GV (Google Ventures), General Catalyst, Accel Partners",5,series_a,43,-19.3,35.5
+HyperFi,biotech,396000.0,2014,Mumbai,India,"Sequoia Capital, Accel Partners",2,seed,7,49.9,15.3
+QuantumAnalytics,saas,33590000.0,2016,Lyon,France,"Benchmark, Founders Fund, Lightspeed Venture Partners, Tiger Global, Battery Ventures, Union Square Ventures",6,series_b,104,-1.6,49.0
+CrestX,fintech,14451000.0,2017,Osaka,Japan,"GV (Google Ventures), Coatue Management, Bessemer Venture Partners",3,series_b,110,60.4,53.0
+ByteAnalytics,edtech,30789000.0,2021,Hamburg,Germany,"Insight Partners, True Ventures, Union Square Ventures",3,series_b,78,16.3,47.4
+NovaAnalytics,fintech,59000.0,2023,Atlanta,United States,"Insight Partners, Lightspeed Venture Partners",2,seed,11,58.4,13.2
+BioPay,fintech,17273000.0,2015,Boston,United States,"500 Startups, Ribbit Capital, True Ventures, Social Capital, General Catalyst, First Round Capital, Techstars",7,series_b,145,91.1,57.0
+QuarkFi,fintech,199000.0,2019,Chennai,India,"NEA, Lightspeed Venture Partners, Andreessen Horowitz, Accel Partners, Khosla Ventures, Tiger Global",6,series_a,54,85.8,32.8
+NexusBase,saas,2902000.0,2022,Delhi,India,"Lux Capital, Plug and Play, Techstars, Index Ventures, General Catalyst, Ribbit Capital",6,series_a,12,2.5,25.9
+CrestHub,ai_ml,32971000.0,2020,New York,United States,"Techstars, Kleiner Perkins, Social Capital",3,series_b,132,119.5,47.2
+PrimeX,fintech,1489000.0,2023,Osaka,Japan,"Union Square Ventures, Tiger Global, SoftBank Vision Fund, Techstars, SOSV",5,series_a,33,77.0,36.4
+NanoTech,cleantech,3311000.0,2016,Hangzhou,China,"Lux Capital, Kleiner Perkins, Benchmark, SoftBank Vision Fund, Social Capital, DST Global, Accel Partners, Greylock Partners",8,series_b,97,94.1,42.2
+BrightHub,fintech,707926000.0,2019,Pune,India,"General Catalyst, Index Ventures, GV (Google Ventures), SoftBank Vision Fund, Kleiner Perkins, Tiger Global, First Round Capital, Coatue Management, Union Square Ventures, Sequoia Capital, Lightspeed Venture Partners, SOSV, DST Global",13,ipo,3438,-12.9,94.4
+EduPay,fintech,706000.0,2022,Singapore,Singapore,"Social Capital, Khosla Ventures",2,series_a,23,47.6,37.4
+Primeco,fintech,2728000.0,2020,Osaka,Japan,"Lightspeed Venture Partners, DST Global, Andreessen Horowitz, NEA",4,series_a,25,111.7,32.5
+MedFi,fintech,710000.0,2021,Berlin,Germany,"SoftBank Vision Fund, Sequoia Capital, Spark Capital, Battery Ventures, Y Combinator",5,series_a,14,-50.0,28.6
+Smartio,ai_ml,7760000.0,2014,São Paulo,Brazil,"SOSV, 500 Startups, GV (Google Ventures), Union Square Ventures, Social Capital, Sequoia Capital, Khosla Ventures",7,series_b,118,94.9,54.5
+ZenSense,saas,1136000.0,2023,New York,United States,"Founders Fund, DST Global, Ribbit Capital, Insight Partners",4,seed,5,-10.0,10.8
+QuarkX,ai_ml,635000.0,2014,São Paulo,Brazil,"Andreessen Horowitz, Union Square Ventures",2,seed,10,11.5,21.2
+PrimeFi,healthtech,8484000.0,2015,San Francisco,United States,"Bessemer Venture Partners, Lux Capital, True Ventures, NEA",4,series_b,53,83.7,48.9
+Pathco,healthtech,16076000.0,2019,Frankfurt,Germany,"GV (Google Ventures), General Catalyst, Greylock Partners, 500 Startups, Ribbit Capital, Benchmark, Techstars, Index Ventures",8,series_b,59,143.8,47.1
+FluxTech,edtech,2627000.0,2020,Miami,United States,"Founders Fund, Social Capital",2,seed,8,82.6,21.9
+QuantumBio,healthtech,1809000.0,2015,Chicago,United States,"Lux Capital, Spark Capital, Bessemer Venture Partners, Y Combinator",4,seed,9,18.5,16.2
+QuarkAI,saas,31491000.0,2021,Bristol,United Kingdom,"Index Ventures, Khosla Ventures, NEA, Andreessen Horowitz",4,series_a,31,72.0,28.9
+NeoMind,biotech,24325000.0,2018,Chicago,United States,"First Round Capital, Battery Ventures, DST Global, Plug and Play, Coatue Management, SoftBank Vision Fund, Bessemer Venture Partners, Spark Capital, General Catalyst, Benchmark",10,series_c,297,12.9,64.2
+GreenFi,saas,127000.0,2018,Los Angeles,United States,First Round Capital,1,seed,14,-16.0,10.7
+NovaForge,healthtech,4696000.0,2011,Mumbai,India,"Lightspeed Venture Partners, Ribbit Capital, Lux Capital, Accel Partners, Y Combinator",5,series_a,21,64.6,30.5
+ScoutBase,healthtech,229000.0,2021,Vancouver,Canada,"Y Combinator, Battery Ventures, Lightspeed Venture Partners",3,seed,13,-10.4,8.8
+VibeTech,healthtech,21202000.0,2019,Berlin,Germany,"GV (Google Ventures), Tiger Global, Greylock Partners, Lux Capital, Y Combinator, Sequoia Capital, SoftBank Vision Fund",7,series_b,135,18.1,51.0
+NeoUp,ecommerce,6088000.0,2024,Hyderabad,India,"SoftBank Vision Fund, NEA",2,seed,18,73.2,9.6
+EmberX,ai_ml,5618000.0,2017,Lyon,France,"Y Combinator, Social Capital, Battery Ventures, Bessemer Venture Partners, Index Ventures",5,series_a,11,99.8,28.5
+Pathly,healthtech,13319000.0,2012,Melbourne,Australia,"GV (Google Ventures), Spark Capital, Y Combinator, Founders Fund, Social Capital, Plug and Play",6,series_b,30,-4.1,44.2
+PulseNet,saas,83040000.0,2013,Hamburg,Germany,"Spark Capital, Khosla Ventures, True Ventures, Plug and Play, Union Square Ventures, Social Capital",6,series_b,102,-29.4,49.1
+QuarkStack,healthtech,2314000.0,2023,Tokyo,Japan,"DST Global, Union Square Ventures, 500 Startups, Spark Capital",4,series_a,49,96.2,29.9
+HelixForge,ai_ml,3121000.0,2019,Chicago,United States,"Spark Capital, Greylock Partners, SOSV, Benchmark, True Ventures",5,series_a,19,65.1,42.9
+EdgeStack,saas,12540000.0,2020,London,United Kingdom,"Union Square Ventures, Index Ventures, True Ventures, Benchmark",4,series_b,84,-8.6,41.4
+ByteFi,saas,5350000.0,2016,Boston,United States,"Khosla Ventures, Lightspeed Venture Partners, Benchmark, Kleiner Perkins, GV (Google Ventures)",5,series_a,56,65.3,39.7
+WaveSystems,cleantech,77000.0,2016,Stockholm,Sweden,"Plug and Play, Greylock Partners",2,seed,9,-23.2,21.1
+Blueco,healthtech,366000.0,2014,Hangzhou,China,"Accel Partners, Sequoia Capital, Ribbit Capital, Battery Ventures",4,seed,13,-3.0,16.6
+Helixify,fintech,2191000.0,2012,Austin,United States,"Battery Ventures, SOSV, True Ventures, DST Global, First Round Capital, 500 Startups",6,series_a,35,4.1,32.0
+DeepOS,fintech,1500000.0,2017,Haifa,Israel,"Greylock Partners, Techstars, Union Square Ventures, GV (Google Ventures)",4,seed,13,3.6,10.7
+OrbitNet,healthtech,12357000.0,2014,Singapore,Singapore,"SoftBank Vision Fund, Khosla Ventures, 500 Startups, Coatue Management, SOSV, Founders Fund",6,series_b,79,42.0,45.6
+GridGo,biotech,12671000.0,2019,Seattle,United States,"Y Combinator, True Ventures",2,seed,10,-27.9,26.1
+PrimeTech,fintech,1124000.0,2013,New York,United States,"GV (Google Ventures), SOSV, Ribbit Capital, First Round Capital",4,series_a,13,108.9,27.1
+CrestFlow,saas,10833000.0,2016,Sydney,Australia,"Index Ventures, DST Global, Techstars",3,series_a,52,24.5,42.4
+CrestHealth,saas,515000.0,2023,Denver,United States,"Spark Capital, 500 Startups",2,series_a,17,-29.7,32.6
+CoreWorks,saas,679319000.0,2023,Boston,United States,"Insight Partners, Sequoia Capital, Lux Capital, 500 Startups, SoftBank Vision Fund, Coatue Management, NEA, Index Ventures, Tiger Global, GV (Google Ventures)",10,series_c,417,-5.6,65.1
+QuantumStack,saas,49597000.0,2014,Geneva,Switzerland,"Spark Capital, DST Global, SOSV, 500 Startups, First Round Capital, Lightspeed Venture Partners",6,series_c,226,92.5,61.9
+SmartPay,fintech,492171000.0,2024,Waterloo,Canada,"Ribbit Capital, NEA, SoftBank Vision Fund, First Round Capital, True Ventures, Insight Partners, Accel Partners, GV (Google Ventures), Lux Capital, Techstars, General Catalyst, Founders Fund, Sequoia Capital",13,ipo,4979,26.8,90.9
+PrimePay,healthtech,18000.0,2022,Boston,United States,GV (Google Ventures),1,seed,9,45.4,10.8
+SwiftGo,edtech,7108000.0,2016,Abu Dhabi,UAE,"First Round Capital, Benchmark, Andreessen Horowitz",3,series_a,31,-50.0,27.1
+Hyperify,ecommerce,151000.0,2019,Haifa,Israel,"GV (Google Ventures), Techstars, Union Square Ventures",3,seed,8,54.4,33.3
+ByteFlow,saas,26621000.0,2013,Melbourne,Australia,"Techstars, Bessemer Venture Partners, Y Combinator",3,series_a,41,-7.5,22.9
+GridFlow,biotech,21391000.0,2014,Frankfurt,Germany,"Lightspeed Venture Partners, Tiger Global, Y Combinator, DST Global, SOSV",5,series_c,212,106.0,68.8
+Orbitly,fintech,166000.0,2015,Seattle,United States,"Spark Capital, DST Global, Lightspeed Venture Partners, Y Combinator",4,seed,2,94.1,25.6
+EcoForge,healthtech,8237000.0,2017,San Francisco,United States,"Khosla Ventures, GV (Google Ventures), Battery Ventures, DST Global",4,series_b,87,-50.0,43.4
+Arcco,fintech,1131000.0,2023,Boston,United States,"Battery Ventures, Benchmark, Social Capital, Lightspeed Venture Partners, DST Global",5,series_a,56,-50.0,22.1
+EdgeGo,saas,965000.0,2012,Hamburg,Germany,"Sequoia Capital, Insight Partners, SOSV, Accel Partners",4,seed,3,21.5,22.9
+LinkBase,healthtech,2391000.0,2024,New York,United States,Y Combinator,1,seed,18,-34.8,9.3
+NexusStack,saas,40702000.0,2016,San Francisco,United States,"Tiger Global, Y Combinator, 500 Startups, DST Global, First Round Capital, Benchmark, Plug and Play, Accel Partners",8,series_c,122,48.4,82.2
+HyperSpace,saas,4244000.0,2024,Tokyo,Japan,"Greylock Partners, SOSV, DST Global",3,series_a,52,23.7,26.6
+ZenFlow,saas,11758000.0,2016,Seattle,United States,"True Ventures, Greylock Partners, Insight Partners, Spark Capital, Social Capital",5,series_a,32,23.9,35.3
+CoreGo,edtech,532000.0,2011,Berlin,Germany,"GV (Google Ventures), Tiger Global",2,series_a,21,-5.0,31.4
+EdgeSystems,biotech,713000.0,2020,Edinburgh,United Kingdom,Lux Capital,1,seed,4,-26.0,21.3
+SynthSystems,healthtech,284000.0,2021,Toulouse,France,"SOSV, Plug and Play, Bessemer Venture Partners, True Ventures",4,seed,16,112.0,11.6
+BrightMind,healthtech,68527000.0,2020,Manchester,United Kingdom,"Battery Ventures, Lux Capital, Social Capital, Union Square Ventures, Bessemer Venture Partners, Ribbit Capital",6,series_c,89,-25.7,61.8
+RedHub,fintech,12486000.0,2018,Denver,United States,"Accel Partners, Andreessen Horowitz, Greylock Partners, Union Square Ventures",4,series_b,37,86.8,46.9
+DawnCloud,saas,10634000.0,2015,Montreal,Canada,"Khosla Ventures, Founders Fund, Sequoia Capital, Spark Capital, Andreessen Horowitz, GV (Google Ventures), Kleiner Perkins, Y Combinator",8,series_b,103,41.2,61.3
+BrightOS,saas,17000.0,2021,Cambridge,United Kingdom,Founders Fund,1,seed,19,84.6,21.5
+DataLabs,healthtech,10251000.0,2022,Boston,United States,"Founders Fund, Tiger Global, General Catalyst",3,series_b,63,27.8,64.5
+GridTech,biotech,33080000.0,2013,San Francisco,United States,"Index Ventures, Founders Fund, Sequoia Capital",3,series_b,67,149.3,52.8
+CrestOS,edtech,9196000.0,2020,Cambridge,United Kingdom,"500 Startups, Bessemer Venture Partners, DST Global, Lightspeed Venture Partners, Social Capital, Lux Capital",6,series_b,141,-49.4,56.5
+DataHealth,saas,4293000.0,2021,Chicago,United States,"Techstars, Bessemer Venture Partners, Accel Partners, Founders Fund, General Catalyst",5,series_a,43,23.8,34.1
+Aeroly,ai_ml,108000.0,2015,Vancouver,Canada,"Bessemer Venture Partners, NEA",2,seed,13,19.8,9.9
+EduHub,healthtech,332000.0,2022,Manchester,United Kingdom,Plug and Play,1,seed,17,6.8,12.0
+EdgeX,cleantech,205000.0,2018,Chennai,India,"Y Combinator, Kleiner Perkins, Andreessen Horowitz",3,seed,16,66.6,12.9
+EcoUp,edtech,7325000.0,2020,Montreal,Canada,"NEA, Tiger Global",2,series_a,11,56.0,31.9
+Orbitco,healthtech,1006000.0,2014,Rotterdam,Netherlands,Kleiner Perkins,1,seed,18,40.1,20.6
+NeoForge,healthtech,304887000.0,2022,Tel Aviv,Israel,"Index Ventures, Lux Capital, Y Combinator, Tiger Global, Bessemer Venture Partners, Coatue Management, Khosla Ventures, Lightspeed Venture Partners",8,ipo,1477,37.2,87.4
+SynthSpace,saas,817000.0,2013,San Francisco,United States,"DST Global, First Round Capital, Tiger Global",3,seed,14,8.1,25.6
+HyperFlow,fintech,241686000.0,2013,Austin,United States,"GV (Google Ventures), Index Ventures, Founders Fund, DST Global, True Ventures, Plug and Play, Y Combinator, Kleiner Perkins",8,series_c,165,-40.4,63.9
+Neoio,edtech,50076000.0,2012,Chicago,United States,"DST Global, True Ventures, Plug and Play, Union Square Ventures, Social Capital, Insight Partners, Accel Partners, Coatue Management, Sequoia Capital, 500 Startups",10,series_c,462,31.4,72.8
+DawnX,healthtech,674000.0,2020,Denver,United States,"Accel Partners, Bessemer Venture Partners, Y Combinator",3,seed,2,-3.5,11.7
+EcoLogic,edtech,8682000.0,2021,Bangalore,India,"Accel Partners, General Catalyst, Insight Partners",3,series_a,30,46.4,30.3
+Emberly,cleantech,5817000.0,2015,Haifa,Israel,"Greylock Partners, 500 Startups, Kleiner Perkins, Ribbit Capital, Tiger Global",5,series_a,44,-12.8,28.0
+EduLogic,fintech,1030000.0,2013,London,United Kingdom,"SOSV, Plug and Play, Insight Partners, Union Square Ventures",4,series_a,10,56.3,34.5
+FluxForge,ai_ml,1232000.0,2021,Chennai,India,"Founders Fund, Khosla Ventures, Coatue Management",3,series_a,37,58.2,32.8
+PixelGo,saas,67298000.0,2024,New York,United States,"Social Capital, Bessemer Venture Partners, NEA, Lux Capital, Lightspeed Venture Partners",5,series_c,304,33.6,73.6
+FinGo,cleantech,72993000.0,2023,Bangalore,India,"GV (Google Ventures), Battery Ventures, Bessemer Venture Partners, SoftBank Vision Fund, Lightspeed Venture Partners, DST Global, First Round Capital, General Catalyst, 500 Startups",9,series_c,387,52.7,69.4
+GreenAI,edtech,583414000.0,2017,Amsterdam,Netherlands,"Andreessen Horowitz, Sequoia Capital, Index Ventures, Social Capital, Founders Fund, Techstars, GV (Google Ventures), DST Global, Kleiner Perkins, Lightspeed Venture Partners, SOSV, Spark Capital, Y Combinator, NEA",14,ipo,4218,27.6,83.9
+BlueSolutions,edtech,20006000.0,2020,New York,United States,"DST Global, Lightspeed Venture Partners, Ribbit Capital, True Ventures",4,series_a,16,105.8,28.1
+SmartSolutions,saas,33176000.0,2016,Delhi,India,"Battery Ventures, Benchmark, Techstars, Kleiner Perkins",4,series_a,42,82.9,24.8
+ForgeOS,ai_ml,95000.0,2023,Seoul,South Korea,"Founders Fund, Insight Partners, Kleiner Perkins, Y Combinator",4,seed,4,52.7,33.2
+LinkWorks,saas,15083000.0,2020,Haifa,Israel,"Coatue Management, Sequoia Capital, Plug and Play, Lightspeed Venture Partners, Kleiner Perkins, Benchmark, Spark Capital, DST Global, Union Square Ventures, Y Combinator",10,series_c,450,-27.7,89.2
+RelayLabs,fintech,21550000.0,2023,Edinburgh,United Kingdom,"Union Square Ventures, Coatue Management, Ribbit Capital, Index Ventures, Y Combinator",5,series_c,214,104.2,62.4
+CloudLogic,healthtech,4007000.0,2010,Rio de Janeiro,Brazil,"Battery Ventures, Spark Capital, Founders Fund",3,series_a,53,182.2,24.4
+PrimeAI,fintech,4735000.0,2019,Denver,United States,"Coatue Management, Lightspeed Venture Partners, True Ventures, Y Combinator, Benchmark",5,series_a,39,4.6,25.9
+DataSolutions,saas,1429976000.0,2019,Amsterdam,Netherlands,"500 Startups, Plug and Play, SoftBank Vision Fund, Greylock Partners, Bessemer Venture Partners, NEA, Khosla Ventures, Battery Ventures, Accel Partners",9,ipo,4275,50.6,91.0
+VibeFlow,biotech,244000.0,2016,Osaka,Japan,"Bessemer Venture Partners, General Catalyst, Social Capital, Union Square Ventures",4,seed,10,22.3,22.7
+DawnOS,ai_ml,15942000.0,2015,Manchester,United Kingdom,"General Catalyst, Coatue Management, Lux Capital, Union Square Ventures, SOSV",5,series_b,143,-13.5,62.2
+ScoutSystems,edtech,282000.0,2013,Chennai,India,"Andreessen Horowitz, DST Global",2,seed,4,80.3,18.8
+MedHub,fintech,5993000.0,2023,Miami,United States,"Ribbit Capital, Coatue Management, SoftBank Vision Fund",3,series_b,141,-25.3,61.3
+UltraSystems,fintech,22020000.0,2020,Madrid,Spain,"NEA, Insight Partners, SOSV",3,series_b,48,40.8,63.8
+Educo,ai_ml,367000.0,2022,Boston,United States,"Lightspeed Venture Partners, Kleiner Perkins, DST Global, Accel Partners",4,seed,2,43.0,16.6
+FinForge,saas,3718000.0,2023,Mumbai,India,"500 Startups, Founders Fund, Index Ventures, Social Capital",4,series_a,50,-13.9,34.8
+Synthify,saas,3166000.0,2023,Haifa,Israel,"Coatue Management, Social Capital, NEA, Insight Partners",4,series_a,47,112.8,30.7
+HyperAI,fintech,4923000.0,2018,Sydney,Australia,"SoftBank Vision Fund, GV (Google Ventures)",2,seed,2,104.4,23.5
+NeoPay,saas,5326000.0,2018,Shenzhen,China,"Lightspeed Venture Partners, NEA, General Catalyst",3,series_b,132,80.5,52.5
+Sageio,edtech,1687000.0,2019,Hyderabad,India,"Founders Fund, Plug and Play, General Catalyst",3,seed,8,30.8,17.7
+ByteStack,fintech,457000.0,2016,Toulouse,France,"Plug and Play, Union Square Ventures, Index Ventures",3,seed,11,47.4,16.6
+WaveLabs,healthtech,920000.0,2023,Madrid,Spain,Sequoia Capital,1,seed,8,83.5,24.9
+Vertexco,saas,14444000.0,2017,Melbourne,Australia,"Founders Fund, Bessemer Venture Partners, GV (Google Ventures), Index Ventures, True Ventures",5,series_c,471,55.6,66.5
+AtlasTech,healthtech,29442000.0,2013,Singapore,Singapore,"Sequoia Capital, Andreessen Horowitz, First Round Capital, Khosla Ventures, Lux Capital",5,series_c,338,37.9,70.3
+NeoHub,fintech,7478000.0,2020,Tel Aviv,Israel,"Lightspeed Venture Partners, Benchmark, Kleiner Perkins, Ribbit Capital, Index Ventures",5,series_a,30,61.2,30.5
+WaveX,biotech,31001000.0,2012,Chennai,India,"True Ventures, Insight Partners, Coatue Management, Y Combinator, Lux Capital, Accel Partners, General Catalyst, Khosla Ventures, Lightspeed Venture Partners",9,series_c,371,29.6,68.4
+NovaX,ai_ml,739000.0,2018,Cambridge,United Kingdom,"Battery Ventures, Lux Capital, Khosla Ventures, Bessemer Venture Partners, Founders Fund, Social Capital",6,series_a,32,-35.1,26.4
+SynthGo,biotech,149000.0,2018,Paris,France,SOSV,1,seed,2,55.9,22.2
+ArcMind,ai_ml,102000.0,2020,Boston,United States,"Techstars, Y Combinator, Kleiner Perkins, Plug and Play",4,seed,19,-50.0,9.3
+NanoForge,cleantech,100000.0,2021,Manchester,United Kingdom,"Accel Partners, SOSV, Y Combinator, Andreessen Horowitz",4,seed,4,57.1,9.6
+GridAnalytics,healthtech,166000.0,2022,Cambridge,United Kingdom,"Insight Partners, Sequoia Capital, Index Ventures",3,seed,6,67.1,26.0
+LinkTech,ai_ml,8502000.0,2021,Mumbai,India,"Insight Partners, SOSV, General Catalyst, Ribbit Capital",4,series_a,52,79.8,28.3
+VertexX,ai_ml,707682000.0,2024,Hyderabad,India,"First Round Capital, True Ventures, DST Global, General Catalyst, Lux Capital, NEA, Ribbit Capital, Coatue Management, Lightspeed Venture Partners, Benchmark, Spark Capital, Techstars, Plug and Play",13,ipo,4588,24.3,89.4
+Quarkco,edtech,2131000.0,2016,Los Angeles,United States,"DST Global, SoftBank Vision Fund, Tiger Global, Union Square Ventures, Y Combinator, Plug and Play",6,series_a,20,102.0,45.9
+NovaNet,edtech,1386000.0,2023,Miami,United States,"Insight Partners, Index Ventures, Ribbit Capital",3,seed,13,129.1,19.7
+EduOS,edtech,46000.0,2013,Atlanta,United States,"Greylock Partners, Andreessen Horowitz, 500 Startups",3,seed,2,76.2,33.1
+MetaCloud,edtech,4687000.0,2014,San Francisco,United States,"Social Capital, First Round Capital, Ribbit Capital, Sequoia Capital, Spark Capital, SOSV, Lightspeed Venture Partners, Benchmark",8,series_b,112,120.2,47.6
+VertexUp,fintech,4763000.0,2015,Berlin,Germany,"Tiger Global, Ribbit Capital, SoftBank Vision Fund",3,series_a,19,73.3,24.5
+NexusTech,fintech,21852000.0,2015,Paris,France,"Tiger Global, NEA, GV (Google Ventures), Ribbit Capital, Lux Capital, Lightspeed Venture Partners, Coatue Management",7,series_c,202,31.1,64.0
+ArcCloud,biotech,148777000.0,2011,Shenzhen,China,"Lightspeed Venture Partners, GV (Google Ventures), Kleiner Perkins, NEA, Index Ventures, Accel Partners, SOSV, Coatue Management, Founders Fund, Benchmark",10,series_c,194,13.3,75.0
+HelixWorks,ai_ml,39271000.0,2020,Seattle,United States,"Accel Partners, SOSV, Index Ventures, Founders Fund, Benchmark, Lightspeed Venture Partners, Andreessen Horowitz, Lux Capital, Union Square Ventures, Bessemer Venture Partners",10,series_c,195,74.2,61.1
+EduWorks,fintech,1589000.0,2017,Pune,India,"Index Ventures, Kleiner Perkins",2,series_a,24,98.3,24.4
+BioLabs,saas,1373000.0,2015,Atlanta,United States,"Khosla Ventures, Accel Partners, First Round Capital, Bessemer Venture Partners, GV (Google Ventures)",5,series_a,59,-43.0,24.2
+HyperUp,ai_ml,505000.0,2016,Vancouver,Canada,"Index Ventures, Techstars, GV (Google Ventures), Accel Partners",4,seed,11,102.8,20.7
+HaloSolutions,fintech,106122000.0,2021,Hyderabad,India,"Plug and Play, 500 Startups, Insight Partners, Kleiner Perkins",4,series_b,135,31.2,51.0
+VibeSolutions,fintech,2414000.0,2021,Stockholm,Sweden,"Lux Capital, Bessemer Venture Partners",2,seed,2,145.0,17.8
+LinkPay,fintech,1546000.0,2014,Los Angeles,United States,"GV (Google Ventures), Benchmark, Techstars",3,series_a,38,45.7,40.4
+NexusSolutions,fintech,4532000.0,2021,Abu Dhabi,UAE,"Greylock Partners, First Round Capital, DST Global, Benchmark",4,series_b,90,57.7,43.7
+UltraSolutions,cleantech,21208000.0,2019,Mumbai,India,"Ribbit Capital, Insight Partners, Spark Capital, Andreessen Horowitz, Founders Fund, Benchmark, First Round Capital, SOSV, Union Square Ventures, GV (Google Ventures)",10,series_c,128,84.2,69.9
+Sageco,saas,11000.0,2019,San Francisco,United States,"GV (Google Ventures), DST Global",2,seed,14,8.4,22.8
+SageHub,healthtech,23623000.0,2022,Montreal,Canada,"Plug and Play, First Round Capital, Coatue Management, Battery Ventures, DST Global, Sequoia Capital",6,series_c,308,77.3,57.4
+Redco,healthtech,26768000.0,2017,Tokyo,Japan,"Andreessen Horowitz, Social Capital, Battery Ventures",3,series_a,16,37.8,25.0
+QuantumWorks,fintech,3800000.0,2020,Atlanta,United States,"Founders Fund, Union Square Ventures, SoftBank Vision Fund, Andreessen Horowitz",4,seed,2,-13.2,23.3
+NexusCloud,ai_ml,5260000.0,2012,Stockholm,Sweden,"General Catalyst, Coatue Management, Greylock Partners, Tiger Global, Plug and Play, GV (Google Ventures), 500 Startups, Kleiner Perkins",8,series_b,83,16.0,59.1
+EdgeBio,cleantech,25000000.0,2019,New York,United States,"Union Square Ventures, Benchmark, Social Capital, NEA, Coatue Management",5,series_b,89,43.5,51.3
+PixelLabs,cleantech,337000.0,2017,Munich,Germany,General Catalyst,1,seed,13,10.0,9.4
+BioOS,biotech,125000.0,2015,Delhi,India,"Bessemer Venture Partners, NEA, General Catalyst",3,seed,4,68.2,20.3
+Forgeco,ecommerce,654000.0,2019,Boston,United States,"True Ventures, Tiger Global, Plug and Play",3,series_a,53,24.0,38.4
+BioSolutions,saas,1495000.0,2020,Toulouse,France,"Spark Capital, SoftBank Vision Fund, 500 Startups, NEA",4,series_a,28,21.8,32.6
+NeoOS,cleantech,1015000.0,2021,Miami,United States,"Accel Partners, Bessemer Venture Partners, 500 Startups, Lux Capital, True Ventures, Y Combinator",6,series_a,15,0.9,41.4
+EduLabs,biotech,67664000.0,2017,Abu Dhabi,UAE,"Plug and Play, Greylock Partners, Kleiner Perkins, Techstars, Tiger Global, Battery Ventures, Benchmark",7,series_c,310,24.3,68.6
+MetaFlow,ai_ml,55000.0,2020,Chennai,India,"Lightspeed Venture Partners, SoftBank Vision Fund, Andreessen Horowitz",3,seed,3,109.9,19.4
+Ultraly,healthtech,9575000.0,2022,Denver,United States,"Insight Partners, Bessemer Venture Partners, Spark Capital, Founders Fund, Social Capital",5,series_a,35,-47.0,22.4
+FinTech,biotech,25568000.0,2020,Shenzhen,China,"DST Global, Kleiner Perkins, Y Combinator, Battery Ventures, Greylock Partners, SOSV, Ribbit Capital",7,series_b,107,-50.0,47.9
+ForgePay,ai_ml,155000.0,2018,Denver,United States,SOSV,1,seed,12,14.8,18.7
+PixelHealth,edtech,158618000.0,2016,Singapore,Singapore,"Tiger Global, Andreessen Horowitz, SOSV, Union Square Ventures, Greylock Partners, Lux Capital, SoftBank Vision Fund, True Ventures, Insight Partners",9,ipo,1417,90.9,86.0
+GridLogic,fintech,260000.0,2017,Waterloo,Canada,Founders Fund,1,seed,19,-47.2,17.3
+HaloSpace,ecommerce,504000.0,2013,Delhi,India,"Y Combinator, Bessemer Venture Partners, Khosla Ventures, SOSV",4,seed,18,45.0,13.8
+NovaPay,biotech,8281000.0,2016,Waterloo,Canada,"SoftBank Vision Fund, Techstars, True Ventures, Accel Partners, Kleiner Perkins, Sequoia Capital",6,series_a,41,49.0,27.2
+ZenUp,saas,905018000.0,2013,Singapore,Singapore,"Andreessen Horowitz, Lux Capital, SoftBank Vision Fund, Y Combinator, Greylock Partners, Plug and Play, Social Capital, First Round Capital, Techstars, 500 Startups, Battery Ventures, Coatue Management",12,ipo,3482,66.5,79.7
+AtlasOS,healthtech,1136000.0,2020,New York,United States,"SOSV, DST Global",2,series_a,34,-19.7,32.6
+BioWorks,fintech,8788000.0,2024,Miami,United States,"Accel Partners, Union Square Ventures, Spark Capital",3,series_a,58,31.8,27.8
+CloudWorks,saas,4480000.0,2018,Hyderabad,India,"Techstars, Spark Capital, Tiger Global, GV (Google Ventures), Benchmark, Ribbit Capital",6,series_a,58,-45.2,29.9
+QuarkSystems,ai_ml,52000.0,2017,Atlanta,United States,"Union Square Ventures, Bessemer Venture Partners, SoftBank Vision Fund",3,seed,18,54.5,10.4
+BlueCloud,edtech,3687000.0,2020,Denver,United States,"GV (Google Ventures), Lux Capital, General Catalyst, Lightspeed Venture Partners, Spark Capital, Bessemer Venture Partners",6,series_a,35,153.4,20.5
+QuarkOS,fintech,306000.0,2021,Austin,United States,Ribbit Capital,1,seed,5,22.3,13.3
+HaloAnalytics,fintech,325533000.0,2022,Denver,United States,"Lux Capital, Ribbit Capital, SoftBank Vision Fund, True Ventures, Founders Fund, Sequoia Capital, Bessemer Venture Partners, Index Ventures",8,ipo,2564,100.7,81.5
+AeroStack,saas,12322000.0,2016,Chicago,United States,"Greylock Partners, SoftBank Vision Fund",2,series_a,57,24.3,32.9
+CrestCloud,cleantech,200000.0,2018,Osaka,Japan,"Sequoia Capital, Andreessen Horowitz",2,seed,13,28.4,20.6
+FluxHealth,biotech,12000.0,2010,Atlanta,United States,"Lightspeed Venture Partners, Social Capital",2,seed,19,73.6,17.9
+PrimeGo,healthtech,1738000.0,2022,Beijing,China,"Union Square Ventures, SOSV, Battery Ventures, Y Combinator",4,series_a,25,55.9,25.3
+SmartOS,ai_ml,15000.0,2016,Manchester,United Kingdom,"Plug and Play, Y Combinator",2,seed,8,78.5,24.8
+LinkNet,edtech,90000.0,2020,Gothenburg,Sweden,"Plug and Play, 500 Startups, Index Ventures, Union Square Ventures, First Round Capital, Y Combinator",6,series_a,56,85.6,44.9
+PulseX,ai_ml,6989000.0,2018,Atlanta,United States,"Coatue Management, Y Combinator, Founders Fund, Techstars, DST Global",5,series_a,34,20.6,38.0
+Primeify,saas,2186000.0,2015,Stockholm,Sweden,"Battery Ventures, Khosla Ventures, Ribbit Capital, Bessemer Venture Partners",4,series_a,47,72.9,32.3
+GridBase,ai_ml,17649000.0,2019,Los Angeles,United States,"Battery Ventures, Plug and Play, Bessemer Venture Partners, NEA, First Round Capital, 500 Startups",6,series_a,33,47.9,25.5
+SmartHub,healthtech,1960000.0,2015,Paris,France,"Accel Partners, Index Ventures, First Round Capital, Spark Capital, NEA, GV (Google Ventures)",6,series_a,34,39.4,22.4
+SynthAnalytics,ai_ml,43086000.0,2018,Edinburgh,United Kingdom,"Spark Capital, NEA, Ribbit Capital, Plug and Play",4,series_b,117,61.8,50.4
+VertexSystems,ai_ml,29027000.0,2014,Stockholm,Sweden,"Ribbit Capital, Index Ventures, Union Square Ventures, Andreessen Horowitz",4,series_a,35,-50.0,41.1
+PrimeAnalytics,ai_ml,792000.0,2020,New York,United States,"Andreessen Horowitz, Spark Capital, Kleiner Perkins",3,seed,4,-10.4,12.4
+AtlasSystems,saas,20729000.0,2023,Los Angeles,United States,"Tiger Global, Lux Capital, Greylock Partners, Ribbit Capital, Y Combinator",5,series_a,49,-0.8,23.3
+BioMind,healthtech,100000.0,2019,Cambridge,United Kingdom,"Accel Partners, Khosla Ventures",2,seed,8,68.1,9.8
+VibeX,cleantech,2171000.0,2022,Boston,United States,"Union Square Ventures, GV (Google Ventures), Lux Capital",3,series_b,59,-11.6,62.8
+SolFlow,fintech,2669000.0,2019,Miami,United States,Plug and Play,1,seed,11,63.1,10.6
+QuantumLabs,saas,998000.0,2015,Pune,India,"GV (Google Ventures), Tiger Global, Y Combinator",3,series_a,58,-8.3,30.2
+Solly,cleantech,74000.0,2016,Bristol,United Kingdom,Andreessen Horowitz,1,seed,3,113.8,11.1
+CrestLogic,healthtech,19355000.0,2014,Seattle,United States,"SoftBank Vision Fund, Spark Capital, Social Capital, Khosla Ventures, Kleiner Perkins, Accel Partners",6,series_b,113,-18.9,52.4
+EmberCloud,ai_ml,1415756000.0,2017,Tel Aviv,Israel,"SOSV, Coatue Management, NEA, DST Global, 500 Startups, Lightspeed Venture Partners",6,ipo,899,38.4,80.6
+VibeAI,fintech,16502000.0,2023,Paris,France,"Kleiner Perkins, Union Square Ventures, SoftBank Vision Fund, Benchmark, Index Ventures",5,series_a,37,22.1,24.0
+RelayFlow,healthtech,2433000.0,2012,Manchester,United Kingdom,"Coatue Management, Techstars",2,seed,14,-1.2,19.4
+QuantumTech,cleantech,1646000.0,2017,Boston,United States,"True Ventures, DST Global, 500 Startups, NEA",4,series_a,51,94.7,42.6
+Greenco,biotech,1342000.0,2011,Hyderabad,India,"Benchmark, Greylock Partners, Y Combinator",3,seed,10,-2.7,8.7
+SageSpace,ai_ml,27000.0,2021,Rio de Janeiro,Brazil,"Y Combinator, Accel Partners, Kleiner Perkins",3,seed,15,54.7,19.5
+HelixSpace,fintech,189000.0,2013,Munich,Germany,"Sequoia Capital, GV (Google Ventures), Ribbit Capital",3,seed,15,30.2,14.1
+CorePay,ai_ml,104193000.0,2021,Chicago,United States,"Kleiner Perkins, Lightspeed Venture Partners, Union Square Ventures, Plug and Play, GV (Google Ventures), Ribbit Capital, Insight Partners",7,series_c,113,-21.5,63.6
+AeroAnalytics,biotech,394074000.0,2020,Cambridge,United Kingdom,"Sequoia Capital, Coatue Management, First Round Capital, Lightspeed Venture Partners, Social Capital, Andreessen Horowitz, Greylock Partners, GV (Google Ventures)",8,ipo,4973,25.9,76.0
+BrightHealth,edtech,8755000.0,2022,Rotterdam,Netherlands,"Y Combinator, Kleiner Perkins, Lux Capital, Accel Partners",4,series_a,50,-5.6,24.2
+Zenco,healthtech,258000.0,2017,New York,United States,"SoftBank Vision Fund, Y Combinator, First Round Capital",3,seed,17,-46.1,9.3
+Quantumco,biotech,27839000.0,2013,Frankfurt,Germany,"Lightspeed Venture Partners, Ribbit Capital, Union Square Ventures, Benchmark, Social Capital",5,series_b,39,26.5,50.3
+MedForge,fintech,306000.0,2018,Hyderabad,India,"Sequoia Capital, Accel Partners, Y Combinator",3,seed,19,-47.9,9.1
+Linkify,fintech,337000.0,2016,Jerusalem,Israel,"Spark Capital, 500 Startups",2,series_a,39,71.5,27.6
+RedSense,fintech,331000.0,2010,Denver,United States,"SOSV, Battery Ventures, Khosla Ventures",3,seed,2,73.1,19.2
+PathLabs,saas,50000.0,2011,Shenzhen,China,Plug and Play,1,seed,12,-2.7,23.9
+DeepAnalytics,edtech,1392000.0,2014,Singapore,Singapore,"Founders Fund, First Round Capital, Benchmark, Lux Capital, Social Capital",5,series_a,37,5.1,22.7
+GridSense,edtech,73000.0,2015,Chicago,United States,"Lightspeed Venture Partners, Sequoia Capital, Coatue Management, Y Combinator",4,seed,7,137.5,8.9
+SageForge,cleantech,15408000.0,2018,Chennai,India,"Union Square Ventures, DST Global, Lux Capital, Benchmark, Bessemer Venture Partners, Accel Partners, NEA, Insight Partners, Greylock Partners",9,series_c,85,-7.5,59.4
+TerraBio,fintech,8745000.0,2019,Singapore,Singapore,"True Ventures, NEA, Union Square Ventures, Y Combinator, Spark Capital",5,series_a,53,-8.3,29.4
+TerraCloud,healthtech,1460000.0,2024,Cambridge,United Kingdom,"Y Combinator, Ribbit Capital, Bessemer Venture Partners, First Round Capital, GV (Google Ventures)",5,series_a,21,142.8,29.3
+OrbitAI,biotech,24000.0,2018,Zurich,Switzerland,"Kleiner Perkins, Andreessen Horowitz, Battery Ventures, Spark Capital",4,seed,8,-3.4,16.5
+RedHealth,edtech,18102000.0,2010,Los Angeles,United States,"Y Combinator, Kleiner Perkins, Spark Capital, Social Capital, Techstars",5,series_b,66,19.1,41.8
+UltraWorks,fintech,37030000.0,2017,Jakarta,Indonesia,"Lux Capital, Coatue Management, Social Capital, Khosla Ventures, GV (Google Ventures)",5,series_c,452,87.1,60.2
+ZenAI,ai_ml,291000.0,2022,Austin,United States,"500 Startups, Bessemer Venture Partners, Plug and Play, Lightspeed Venture Partners",4,seed,13,-26.3,24.7
+PrimeWorks,biotech,4686000.0,2022,Zurich,Switzerland,"General Catalyst, Sequoia Capital, Greylock Partners",3,series_a,44,32.8,32.4
+Solio,ai_ml,2653000.0,2015,Jakarta,Indonesia,"Spark Capital, Accel Partners, Greylock Partners, NEA, Social Capital, Founders Fund",6,series_a,12,106.9,21.2
+Vibeify,saas,484000.0,2018,Shanghai,China,"SOSV, Plug and Play",2,seed,9,61.0,9.9
+ZenCloud,edtech,4235000.0,2018,Jerusalem,Israel,"Khosla Ventures, Index Ventures, First Round Capital, Spark Capital",4,series_a,20,49.7,47.5
+PathNet,saas,12484000.0,2011,New York,United States,"Techstars, Y Combinator, Khosla Ventures",3,series_b,39,27.8,50.6
+SmartX,saas,33000.0,2015,Lyon,France,"Greylock Partners, Coatue Management",2,seed,13,34.1,12.4
+PixelWorks,edtech,243000.0,2021,Edinburgh,United Kingdom,True Ventures,1,seed,10,67.6,6.7
+ApexLogic,ai_ml,217000.0,2018,Denver,United States,Accel Partners,1,seed,6,4.6,13.4
+GreenSense,cleantech,436706000.0,2017,Hyderabad,India,"Union Square Ventures, Benchmark, Coatue Management, Founders Fund, Kleiner Perkins, 500 Startups, First Round Capital",7,ipo,2717,35.2,84.5
+FinHub,cleantech,64302000.0,2017,Delhi,India,"Andreessen Horowitz, Founders Fund, Accel Partners, True Ventures, Kleiner Perkins, Coatue Management",6,series_c,414,-18.5,66.1
+Gridio,healthtech,41792000.0,2021,Austin,United States,"Insight Partners, Lux Capital, Techstars, GV (Google Ventures)",4,series_b,79,-1.9,54.4
+SwiftNet,saas,1850000.0,2022,São Paulo,Brazil,"Lux Capital, Spark Capital, GV (Google Ventures), Sequoia Capital",4,series_a,35,56.0,29.4
+CrestBio,cleantech,1102000.0,2013,Tokyo,Japan,"Index Ventures, Social Capital, Ribbit Capital",3,series_a,42,45.6,33.5
+SageAnalytics,ecommerce,930000.0,2017,Delhi,India,"Lightspeed Venture Partners, Spark Capital, Benchmark, Tiger Global",4,seed,9,-50.0,14.9
+HyperBase,fintech,637000.0,2020,Mumbai,India,"True Ventures, Founders Fund, Spark Capital",3,seed,6,45.6,13.1
+LinkOS,saas,2386000.0,2022,Miami,United States,"Tiger Global, GV (Google Ventures), SoftBank Vision Fund, Ribbit Capital, Plug and Play",5,series_a,25,-11.4,45.2
+LinkBio,biotech,609000.0,2020,Berlin,Germany,Plug and Play,1,seed,6,26.8,21.0
+ByteCloud,ecommerce,45712000.0,2012,Boston,United States,"SoftBank Vision Fund, Khosla Ventures, Y Combinator, Techstars, Ribbit Capital",5,series_b,67,117.8,47.9
+FluxFlow,fintech,8723000.0,2023,Bangalore,India,"500 Startups, General Catalyst, SoftBank Vision Fund, Tiger Global, Plug and Play, Ribbit Capital",6,series_a,17,56.0,33.1
+FinBio,edtech,3375000.0,2018,Singapore,Singapore,"Plug and Play, True Ventures, Index Ventures, DST Global, First Round Capital, SoftBank Vision Fund",6,series_b,141,32.5,59.4
+QuarkNet,saas,10393000.0,2018,Seattle,United States,"Tiger Global, General Catalyst, NEA, Kleiner Perkins, Lux Capital, Accel Partners, Insight Partners, Battery Ventures",8,series_b,58,97.1,43.7
+PathLogic,ai_ml,90434000.0,2012,Atlanta,United States,"Battery Ventures, True Ventures, Tiger Global, SOSV, 500 Startups, Greylock Partners, Andreessen Horowitz, Lightspeed Venture Partners",8,series_c,392,-50.0,60.5
+ZenAnalytics,ai_ml,66283000.0,2021,Rio de Janeiro,Brazil,"SoftBank Vision Fund, GV (Google Ventures), Kleiner Perkins, Founders Fund, Khosla Ventures, Social Capital, Accel Partners, Techstars",8,series_b,62,-38.2,60.2
+OrbitTech,fintech,392000.0,2015,Chennai,India,"Ribbit Capital, Accel Partners, Battery Ventures, Andreessen Horowitz, Khosla Ventures, 500 Startups",6,series_a,25,25.0,22.1
+SolCloud,saas,752827000.0,2015,Atlanta,United States,"SOSV, Sequoia Capital, Khosla Ventures, Greylock Partners, Founders Fund, Techstars, Coatue Management, SoftBank Vision Fund, Benchmark, NEA, True Ventures, DST Global, Insight Partners, Lux Capital, Andreessen Horowitz",15,ipo,253,98.6,79.9
+NeoSpace,fintech,4478000.0,2024,Boston,United States,"Accel Partners, Bessemer Venture Partners, Founders Fund, 500 Startups, Lightspeed Venture Partners, Union Square Ventures",6,series_a,11,34.0,28.8
+MetaOS,ai_ml,282000.0,2020,Atlanta,United States,"Lightspeed Venture Partners, Union Square Ventures, Kleiner Perkins",3,seed,18,99.5,19.9
+HelixFlow,ai_ml,231000.0,2021,Hyderabad,India,Bessemer Venture Partners,1,seed,4,81.3,22.3
+SynthHealth,cleantech,21000.0,2023,Melbourne,Australia,"Insight Partners, Lux Capital, Spark Capital",3,seed,10,3.3,9.6
+QuantumMind,healthtech,41170000.0,2022,Seoul,South Korea,"Founders Fund, Union Square Ventures, First Round Capital, Lightspeed Venture Partners, Y Combinator",5,series_c,499,110.5,78.7
+VertexOS,saas,53855000.0,2019,Waterloo,Canada,"Tiger Global, Greylock Partners, Social Capital, Index Ventures, First Round Capital, Accel Partners, DST Global",7,series_c,229,33.2,91.0
+ApexAnalytics,saas,996000.0,2020,Austin,United States,"Union Square Ventures, Benchmark",2,series_a,32,22.8,22.2
+NeoAnalytics,biotech,6482000.0,2019,Paris,France,"True Ventures, First Round Capital, General Catalyst, Andreessen Horowitz, Union Square Ventures, 500 Startups",6,series_a,42,89.7,30.0
+Waveco,biotech,6827000.0,2022,Haifa,Israel,"Social Capital, Lux Capital, Insight Partners, Sequoia Capital, True Ventures",5,series_b,50,-19.2,51.4
+BlueGo,ecommerce,75000.0,2020,Rio de Janeiro,Brazil,"Techstars, Y Combinator, DST Global",3,seed,9,-40.6,8.8
+Pathio,fintech,80022000.0,2024,Bristol,United Kingdom,"Ribbit Capital, Tiger Global, Benchmark, Khosla Ventures, Battery Ventures",5,series_c,232,84.3,73.0
+Nexusio,fintech,1701000.0,2022,Singapore,Singapore,"Benchmark, Lightspeed Venture Partners, Battery Ventures, Spark Capital, Lux Capital",5,series_a,30,-1.5,33.2
+NeoNet,fintech,97625000.0,2019,Mumbai,India,"Bessemer Venture Partners, Plug and Play, SoftBank Vision Fund, DST Global",4,series_c,389,16.4,68.0
+ApexPay,healthtech,142000.0,2019,Sydney,Australia,Ribbit Capital,1,seed,17,-37.9,13.5
+OrbitMind,fintech,1243978000.0,2012,Austin,United States,"Coatue Management, Founders Fund, Khosla Ventures, SoftBank Vision Fund, Battery Ventures, General Catalyst",6,ipo,2294,24.7,87.0
+GreenStack,fintech,6657000.0,2019,Melbourne,Australia,"Sequoia Capital, Benchmark, Index Ventures",3,series_a,41,59.2,30.7
+MedX,fintech,153000.0,2018,Vancouver,Canada,"Insight Partners, Lightspeed Venture Partners",2,seed,8,128.4,11.7
+SmartTech,healthtech,1258000.0,2020,Sydney,Australia,"Khosla Ventures, Tiger Global, Y Combinator, Spark Capital",4,series_a,26,127.3,28.7
+Gridly,edtech,2049000.0,2013,Bristol,United Kingdom,"Spark Capital, Social Capital, Khosla Ventures",3,series_a,12,107.8,30.3
+Nanoly,ai_ml,2099000.0,2016,Toronto,Canada,"500 Startups, Sequoia Capital",2,series_a,37,51.5,30.0
+Primeio,fintech,119913000.0,2022,Hamburg,Germany,"Techstars, Benchmark, Khosla Ventures, Accel Partners",4,series_c,448,23.3,57.5
+ApexHealth,ai_ml,3551000.0,2021,Shenzhen,China,"Lux Capital, Techstars",2,series_a,11,25.1,22.9
+PulseFlow,fintech,10587000.0,2014,Miami,United States,"GV (Google Ventures), Accel Partners, Founders Fund",3,series_a,18,27.5,30.7
+DeepBio,healthtech,23505000.0,2024,San Francisco,United States,"Ribbit Capital, SoftBank Vision Fund, SOSV, Greylock Partners, Social Capital, True Ventures, First Round Capital, Lux Capital",8,series_b,43,36.9,51.7
+NovaLabs,cleantech,1433000.0,2018,Madrid,Spain,"Founders Fund, Benchmark",2,series_a,40,72.4,30.9
+RelayPay,ai_ml,5538000.0,2016,Chicago,United States,"GV (Google Ventures), Founders Fund, Bessemer Venture Partners, 500 Startups, Andreessen Horowitz, Khosla Ventures, Techstars, Battery Ventures",8,series_b,45,38.1,41.3
+QuantumBase,ecommerce,2066000.0,2014,Mumbai,India,"Khosla Ventures, Lux Capital, General Catalyst, Benchmark, First Round Capital, Coatue Management, Index Ventures, DST Global",8,series_b,91,68.9,54.9
+QuantumAI,saas,446000.0,2019,San Francisco,United States,"Bessemer Venture Partners, Techstars, DST Global, Insight Partners, First Round Capital",5,series_a,50,82.9,33.3
+SageSystems,ai_ml,326827000.0,2017,Atlanta,United States,"Sequoia Capital, Spark Capital, Index Ventures, General Catalyst, Lux Capital",5,ipo,4423,97.3,81.0
+FinUp,healthtech,22831000.0,2021,Busan,South Korea,"Khosla Ventures, Accel Partners, Lightspeed Venture Partners, Insight Partners, Founders Fund, Lux Capital, Union Square Ventures, Bessemer Venture Partners, Spark Capital",9,series_c,130,59.3,74.6
+ApexBase,healthtech,7407000.0,2019,Mumbai,India,"Plug and Play, Techstars, NEA",3,series_b,96,97.6,48.7
+RelayBio,ai_ml,525086000.0,2017,Atlanta,United States,"General Catalyst, Lightspeed Venture Partners, Tiger Global, DST Global, SoftBank Vision Fund, Techstars, Ribbit Capital, Union Square Ventures, 500 Startups, NEA, Lux Capital, Coatue Management",12,ipo,3514,47.5,94.4
+ByteSolutions,ai_ml,3948000.0,2015,Hangzhou,China,"Social Capital, Bessemer Venture Partners, Y Combinator, Techstars, Founders Fund",5,series_a,27,88.8,33.6
+SolSolutions,cleantech,6749000.0,2013,São Paulo,Brazil,"Khosla Ventures, Benchmark, Union Square Ventures, Greylock Partners, Coatue Management, SOSV",6,series_b,125,5.0,45.8
+HaloForge,ecommerce,90245000.0,2016,Frankfurt,Germany,"SoftBank Vision Fund, True Ventures, Tiger Global, Coatue Management, Y Combinator, NEA",6,series_b,31,44.9,49.4
+HaloPay,fintech,89396000.0,2020,Boston,United States,"Social Capital, Coatue Management, Accel Partners, Bessemer Venture Partners, Sequoia Capital, Index Ventures",6,series_b,110,84.8,47.2
+Deepio,ai_ml,2376000.0,2019,Bristol,United Kingdom,"Spark Capital, True Ventures, SOSV, GV (Google Ventures)",4,series_a,38,35.6,26.0
+MetaAI,biotech,23477000.0,2020,Austin,United States,"500 Startups, Greylock Partners, General Catalyst, Andreessen Horowitz, Bessemer Venture Partners, Founders Fund, First Round Capital, GV (Google Ventures)",8,series_b,131,27.3,61.6
+GridUp,fintech,705000.0,2023,Lyon,France,"First Round Capital, DST Global, SoftBank Vision Fund, Plug and Play",4,seed,3,-9.3,20.3
+DataTech,saas,33420000.0,2021,Singapore,Singapore,"Ribbit Capital, Benchmark, Index Ventures, Kleiner Perkins, Battery Ventures, Founders Fund, Sequoia Capital",7,series_b,54,-5.8,51.5
+ZenSpace,healthtech,57000.0,2013,Haifa,Israel,"Union Square Ventures, Kleiner Perkins, Lightspeed Venture Partners",3,seed,12,46.9,17.7
+PixelFi,healthtech,174000.0,2013,Edinburgh,United Kingdom,"Lightspeed Venture Partners, Founders Fund, General Catalyst, Insight Partners",4,seed,13,36.1,10.2
+EmberSolutions,ai_ml,407000.0,2021,Los Angeles,United States,"SOSV, Insight Partners, NEA",3,seed,12,-41.3,26.2
+PathMind,healthtech,644309000.0,2014,Boston,United States,"Index Ventures, Sequoia Capital, First Round Capital, True Ventures, Union Square Ventures, Benchmark, Tiger Global, Khosla Ventures, Andreessen Horowitz, Founders Fund, SOSV",11,ipo,2943,-50.0,79.6
+NovaHealth,biotech,653000.0,2013,Bangalore,India,"Spark Capital, Techstars, General Catalyst",3,seed,18,92.6,7.1
+Pixelio,cleantech,531514000.0,2014,Atlanta,United States,"True Ventures, Coatue Management, Plug and Play, Accel Partners, SOSV",5,ipo,2853,27.3,75.7
+BrightUp,biotech,694000.0,2017,Mumbai,India,"Index Ventures, Founders Fund, Social Capital, Sequoia Capital",4,seed,9,-30.3,14.1
+EcoWorks,ecommerce,91377000.0,2011,London,United Kingdom,"Tiger Global, Union Square Ventures, NEA, Khosla Ventures, Founders Fund, 500 Startups, Social Capital, DST Global",8,series_c,266,37.9,71.4
+SageFi,ai_ml,105358000.0,2020,San Francisco,United States,"Lux Capital, Andreessen Horowitz, Sequoia Capital, Social Capital, NEA, Greylock Partners, Plug and Play",7,series_c,420,32.2,62.9
+NexusFlow,saas,207000.0,2016,Atlanta,United States,Bessemer Venture Partners,1,seed,8,-45.0,8.3
+EdgeLogic,fintech,1680000.0,2019,Paris,France,"General Catalyst, Lightspeed Venture Partners, SOSV",3,seed,19,-43.4,16.0
+OrbitBio,ecommerce,64000.0,2021,Manchester,United Kingdom,"NEA, Battery Ventures, Benchmark, SOSV",4,seed,11,8.2,10.8
+Dataify,cleantech,27270000.0,2024,Munich,Germany,"True Ventures, SoftBank Vision Fund, Bessemer Venture Partners, Union Square Ventures, Battery Ventures, 500 Startups",6,series_a,24,-10.6,25.0
+ZenFi,edtech,9339000.0,2016,Delhi,India,"Plug and Play, Insight Partners, Battery Ventures, Index Ventures, Andreessen Horowitz, Accel Partners",6,series_a,19,74.0,31.3
+GreenBase,ai_ml,30598000.0,2014,Boston,United States,"DST Global, Benchmark, Index Ventures, Union Square Ventures, Bessemer Venture Partners, Lux Capital, Founders Fund",7,series_c,99,65.3,74.3
+Primely,saas,42072000.0,2020,Dublin,Ireland,"Lux Capital, Benchmark, Khosla Ventures, Sequoia Capital, General Catalyst, SOSV, Y Combinator, Bessemer Venture Partners",8,series_b,145,87.2,51.0
+EcoTech,saas,719000.0,2018,Paris,France,"Greylock Partners, Lightspeed Venture Partners, Accel Partners, True Ventures, Founders Fund",5,series_a,43,-34.5,27.5
+VibeHub,fintech,561000.0,2018,Tel Aviv,Israel,"Bessemer Venture Partners, SOSV, Ribbit Capital, Sequoia Capital",4,seed,18,-16.6,12.7
+SynthBio,ecommerce,51298000.0,2018,Munich,Germany,"Y Combinator, Sequoia Capital, Khosla Ventures, Insight Partners, Bessemer Venture Partners, DST Global, Social Capital, SoftBank Vision Fund, Union Square Ventures",9,series_c,313,-27.3,61.7
+PulseUp,ecommerce,131000.0,2018,Frankfurt,Germany,"Founders Fund, Battery Ventures, 500 Startups",3,seed,6,121.5,30.0
+ArcOS,fintech,306000.0,2020,San Francisco,United States,Index Ventures,1,seed,17,128.9,7.6
+PulseGo,saas,102847000.0,2010,Manchester,United Kingdom,"500 Startups, First Round Capital, Techstars, True Ventures, SoftBank Vision Fund, Union Square Ventures, NEA",7,series_c,330,97.0,64.9
+PathFlow,healthtech,34964000.0,2021,Toulouse,France,"True Ventures, GV (Google Ventures), Khosla Ventures, Insight Partners, Lux Capital, Founders Fund, Sequoia Capital",7,series_c,470,51.3,72.9
+HyperSystems,ecommerce,15647000.0,2018,Singapore,Singapore,"Greylock Partners, Tiger Global, GV (Google Ventures), Y Combinator, Andreessen Horowitz",5,series_b,130,10.0,57.7
+Novaio,saas,6629000.0,2020,Montreal,Canada,"Insight Partners, SOSV, 500 Startups",3,series_b,123,24.5,59.1
+MedUp,fintech,47000.0,2023,Rio de Janeiro,Brazil,"Andreessen Horowitz, Battery Ventures, Greylock Partners, Index Ventures",4,seed,6,-46.2,21.3
+TerraSense,ecommerce,2261000.0,2011,Hangzhou,China,"Sequoia Capital, Lux Capital",2,series_a,40,37.6,30.9
+ZenLogic,saas,6643000.0,2020,Berlin,Germany,"500 Startups, Ribbit Capital",2,seed,8,127.8,12.0
+IonBase,ai_ml,415000.0,2016,Atlanta,United States,"Plug and Play, Insight Partners",2,seed,2,42.2,11.8
+HelixX,cleantech,47000.0,2018,Atlanta,United States,"Coatue Management, Kleiner Perkins, DST Global, Sequoia Capital",4,seed,13,22.3,19.8
+IonLogic,ai_ml,2382000.0,2022,Manchester,United Kingdom,"Social Capital, Battery Ventures, Insight Partners, Founders Fund",4,series_b,42,79.5,44.0
+MedStack,saas,9050000.0,2021,Bangalore,India,"Sequoia Capital, Founders Fund, Index Ventures, Accel Partners, Union Square Ventures",5,series_b,67,52.1,58.4
+ByteBase,ai_ml,586000.0,2015,Miami,United States,"SOSV, Lightspeed Venture Partners, NEA",3,seed,4,48.1,17.9
+CloudFi,healthtech,164000.0,2016,Boston,United States,"Insight Partners, Bessemer Venture Partners, Andreessen Horowitz, SoftBank Vision Fund, Index Ventures, Techstars",6,series_a,43,73.0,31.2
+SynthFi,fintech,3649000.0,2020,Miami,United States,"Lux Capital, True Ventures, Plug and Play, Ribbit Capital",4,series_a,56,77.3,24.3
+TerraUp,ai_ml,279000.0,2015,Seattle,United States,"Khosla Ventures, DST Global",2,seed,14,36.0,8.8
+CloudAI,cleantech,204161000.0,2019,Waterloo,Canada,"Coatue Management, SOSV, Ribbit Capital, Greylock Partners, Benchmark, Kleiner Perkins",6,ipo,3047,45.0,86.8
+Ecoio,healthtech,12157000.0,2021,Austin,United States,"Insight Partners, Accel Partners, First Round Capital, Ribbit Capital, True Ventures, Benchmark, Techstars, Social Capital",8,series_b,94,148.6,73.8
+EmberTech,healthtech,2450000.0,2016,Miami,United States,"Ribbit Capital, First Round Capital, Union Square Ventures",3,seed,16,60.4,17.0
+UltraForge,ai_ml,18611000.0,2018,Miami,United States,"General Catalyst, Techstars, Lux Capital, Bessemer Venture Partners, Index Ventures, Founders Fund, Insight Partners, Benchmark",8,series_c,213,23.3,69.9
+HelixAI,healthtech,963000.0,2021,Manchester,United Kingdom,"GV (Google Ventures), NEA, Ribbit Capital, SoftBank Vision Fund, True Ventures, Kleiner Perkins",6,series_a,32,-14.3,37.4
+DeepSpace,saas,9793000.0,2020,Los Angeles,United States,"Kleiner Perkins, Tiger Global, General Catalyst, Bessemer Venture Partners, True Ventures, Coatue Management",6,series_b,137,31.5,53.8
+Fluxly,edtech,296000.0,2022,Haifa,Israel,"SoftBank Vision Fund, Andreessen Horowitz, NEA",3,seed,15,-17.3,13.1
+Bioify,saas,7062000.0,2017,Austin,United States,"Accel Partners, GV (Google Ventures), First Round Capital, NEA",4,series_a,58,20.8,29.4
+BrightNet,cleantech,1901000.0,2024,Singapore,Singapore,"Kleiner Perkins, Techstars, Bessemer Venture Partners",3,series_a,11,116.7,41.4
+DeepX,ai_ml,19403000.0,2020,San Francisco,United States,"Social Capital, Accel Partners, First Round Capital, Tiger Global, Lightspeed Venture Partners, Founders Fund, DST Global",7,series_b,81,80.4,66.2
+HaloAI,ai_ml,213324000.0,2020,Munich,Germany,"SoftBank Vision Fund, Founders Fund, True Ventures, Y Combinator, Battery Ventures, Sequoia Capital, NEA",7,series_c,409,23.5,62.5
+RelayForge,ecommerce,11443000.0,2014,Lyon,France,"Lux Capital, Andreessen Horowitz, SOSV, Union Square Ventures, Ribbit Capital, Coatue Management",6,series_b,50,-16.5,45.2
+AeroSolutions,fintech,336982000.0,2019,Montreal,Canada,"Benchmark, Techstars, Battery Ventures, GV (Google Ventures), SOSV, Andreessen Horowitz, 500 Startups, Lightspeed Venture Partners, Khosla Ventures, Sequoia Capital, Bessemer Venture Partners",11,ipo,2275,-15.8,78.1
+NanoLogic,fintech,3485000.0,2020,Seattle,United States,"First Round Capital, Benchmark, Greylock Partners",3,series_a,17,71.4,25.4
+GridMind,fintech,588000.0,2014,Dublin,Ireland,"Khosla Ventures, General Catalyst",2,series_a,58,-31.0,27.8
+TerraWorks,healthtech,115000.0,2015,Pune,India,Battery Ventures,1,seed,17,55.6,23.2
+PrimeSolutions,biotech,62000.0,2018,Singapore,Singapore,Khosla Ventures,1,seed,14,-34.0,10.4
+SynthNet,saas,1022000.0,2022,Chennai,India,"Greylock Partners, Founders Fund, Plug and Play",3,series_a,48,-50.0,38.6
+Byteify,ai_ml,2534000.0,2014,Shanghai,China,"Coatue Management, True Ventures, SOSV, Y Combinator",4,series_a,17,-8.1,22.4
+PrimeSense,fintech,15818000.0,2018,São Paulo,Brazil,"Sequoia Capital, Plug and Play, Spark Capital, Accel Partners, Y Combinator, Lux Capital, NEA, GV (Google Ventures)",8,series_c,283,75.9,75.4
+ArcLogic,biotech,52993000.0,2022,Atlanta,United States,"Greylock Partners, SoftBank Vision Fund, Benchmark, NEA, Bessemer Venture Partners, Spark Capital, Union Square Ventures",7,series_c,356,9.7,64.1
+DataFi,ai_ml,1809000.0,2018,London,United Kingdom,"Ribbit Capital, True Ventures, Lux Capital, Battery Ventures, Sequoia Capital",5,series_a,36,-7.5,36.6
+FluxBio,healthtech,384000.0,2023,New York,United States,Y Combinator,1,seed,9,29.5,19.6
+ZenLabs,fintech,12189000.0,2024,Shanghai,China,"500 Startups, Techstars, Lightspeed Venture Partners, Battery Ventures, Insight Partners, True Ventures",6,series_a,57,-48.0,33.9
+IonOS,ai_ml,434000.0,2010,Mumbai,India,"GV (Google Ventures), General Catalyst, Lightspeed Venture Partners, Founders Fund, Sequoia Capital",5,series_a,29,74.5,30.8
+SwiftFlow,saas,22125000.0,2018,Pune,India,"Founders Fund, Lightspeed Venture Partners, First Round Capital, GV (Google Ventures), Accel Partners, Plug and Play, Andreessen Horowitz, Benchmark, Sequoia Capital",9,series_c,163,23.5,70.3
+DawnSystems,fintech,1215492000.0,2017,Mumbai,India,"Benchmark, Y Combinator, 500 Startups, Founders Fund, Coatue Management, Techstars, SOSV",7,ipo,2844,61.6,86.9
+AeroUp,healthtech,32000000.0,2023,Waterloo,Canada,"Plug and Play, Spark Capital, SoftBank Vision Fund, GV (Google Ventures), Ribbit Capital, Lightspeed Venture Partners, Lux Capital, Tiger Global",8,series_b,91,-18.1,61.7
+NanoAnalytics,edtech,43209000.0,2020,Shanghai,China,"Insight Partners, Accel Partners, Coatue Management, Battery Ventures, Plug and Play",5,series_c,237,25.8,71.8
+NovaTech,ai_ml,1496000.0,2020,Bristol,United Kingdom,"Lux Capital, True Ventures, Techstars",3,seed,14,69.9,10.9
+GridFi,saas,17907000.0,2020,Stockholm,Sweden,"GV (Google Ventures), Insight Partners, Lux Capital, Coatue Management",4,series_b,105,7.5,47.6
+SwiftHealth,fintech,216000.0,2021,Atlanta,United States,Lux Capital,1,seed,16,53.4,8.9
+NanoUp,fintech,230158000.0,2020,Zurich,Switzerland,"Union Square Ventures, Techstars, Coatue Management, Bessemer Venture Partners, SoftBank Vision Fund, Battery Ventures, Tiger Global, Benchmark, Khosla Ventures, Insight Partners",10,ipo,1046,-6.2,89.3
+GreenHealth,edtech,7729000.0,2023,Chennai,India,"Y Combinator, Accel Partners, Battery Ventures, SoftBank Vision Fund, Plug and Play",5,series_b,90,-16.2,59.4
+HelixGo,healthtech,774000.0,2011,Austin,United States,"500 Startups, Greylock Partners, Plug and Play, Founders Fund, Khosla Ventures",5,series_a,12,54.1,22.8
+MedCloud,saas,6544000.0,2017,Jerusalem,Israel,"Sequoia Capital, Union Square Ventures, Spark Capital, Benchmark, Lightspeed Venture Partners, First Round Capital",6,series_a,10,-50.0,34.3
+PulseWorks,ecommerce,107001000.0,2014,Chennai,India,"Battery Ventures, Union Square Ventures, Social Capital, Tiger Global, NEA, Coatue Management, SOSV, Index Ventures, Accel Partners, DST Global",10,series_c,473,38.2,61.8
+WaveBase,healthtech,1459000.0,2018,Zurich,Switzerland,"Spark Capital, Ribbit Capital, DST Global, NEA, Index Ventures",5,series_a,51,107.9,44.4
+CoreTech,fintech,36000.0,2018,San Francisco,United States,Ribbit Capital,1,seed,2,-46.5,15.4
+VertexBio,ecommerce,46949000.0,2023,Mumbai,India,"500 Startups, Lux Capital",2,series_a,46,31.3,26.6
+CloudAnalytics,ai_ml,2356000.0,2018,Denver,United States,Accel Partners,1,seed,2,-29.4,16.6
+EmberFlow,saas,20523000.0,2019,Vancouver,Canada,"First Round Capital, GV (Google Ventures), Coatue Management, Index Ventures, Andreessen Horowitz, Sequoia Capital",6,series_b,143,48.1,49.7
+GreenWorks,saas,1210000.0,2017,Boston,United States,"Index Ventures, SoftBank Vision Fund, True Ventures, 500 Startups",4,seed,5,77.9,21.1
+SynthOS,fintech,65000.0,2021,Paris,France,"Insight Partners, Benchmark",2,seed,3,108.4,16.7
+SynthPay,ecommerce,1488000.0,2017,Shenzhen,China,"General Catalyst, Plug and Play, Spark Capital, Coatue Management",4,series_a,22,75.1,32.9
+ByteAI,edtech,1619000.0,2016,Chicago,United States,"Battery Ventures, NEA, Plug and Play",3,series_a,29,69.4,39.0
+NanoLabs,healthtech,2675000.0,2020,New York,United States,"500 Startups, Y Combinator",2,seed,17,80.6,28.4
+TerraTech,edtech,418000.0,2016,Cambridge,United Kingdom,"Founders Fund, GV (Google Ventures), Greylock Partners, Tiger Global",4,series_a,42,6.8,22.3
+PixelX,fintech,647091000.0,2017,Sydney,Australia,"Lux Capital, Accel Partners, NEA, Founders Fund, Plug and Play",5,ipo,4136,79.2,89.0
+Dataly,fintech,200000.0,2013,Frankfurt,Germany,"500 Startups, Ribbit Capital",2,seed,14,-9.4,15.9
+AeroMind,ai_ml,322000.0,2021,Mumbai,India,"Index Ventures, NEA, Insight Partners, Social Capital",4,seed,13,89.3,12.4
+PulseHealth,healthtech,10630000.0,2018,Singapore,Singapore,"DST Global, Benchmark, Social Capital, Lightspeed Venture Partners, Lux Capital, Tiger Global, Techstars, True Ventures",8,series_b,64,49.1,49.7
+ScoutSolutions,ai_ml,4676000.0,2018,Shanghai,China,"Index Ventures, SoftBank Vision Fund, Benchmark",3,series_a,38,29.0,35.1
+OrbitSystems,saas,5322000.0,2023,Seattle,United States,"Lightspeed Venture Partners, Tiger Global, Benchmark, First Round Capital",4,series_a,24,32.2,37.2
+DeepNet,fintech,66077000.0,2014,Manchester,United Kingdom,"Insight Partners, Accel Partners, GV (Google Ventures), NEA, Lightspeed Venture Partners",5,series_c,97,29.5,65.5
+ScoutLogic,fintech,91000.0,2018,Boston,United States,Insight Partners,1,seed,10,94.9,6.1
+EdgeFlow,ai_ml,1407000.0,2021,Tel Aviv,Israel,"SoftBank Vision Fund, Founders Fund, Kleiner Perkins",3,seed,2,41.0,20.6
+PulseStack,fintech,46511000.0,2024,Tokyo,Japan,"Tiger Global, First Round Capital, Spark Capital, SOSV, Andreessen Horowitz, Ribbit Capital, NEA",7,series_b,55,8.7,51.0
+EdgeSpace,healthtech,1204000.0,2024,Shanghai,China,"Khosla Ventures, Greylock Partners, Social Capital",3,seed,4,-19.3,21.8
+Redio,ai_ml,34437000.0,2011,Shenzhen,China,"First Round Capital, Coatue Management, General Catalyst, Insight Partners, SOSV, Benchmark",6,series_b,39,-39.3,51.7
+DawnFlow,ecommerce,1608000.0,2019,Waterloo,Canada,"DST Global, Andreessen Horowitz",2,seed,18,-24.0,9.1
+Crestly,edtech,10086000.0,2023,Berlin,Germany,"DST Global, Accel Partners, 500 Startups",3,series_a,19,50.1,35.7
+EduSpace,ai_ml,217000.0,2017,Atlanta,United States,SOSV,1,seed,4,-17.3,17.7
+BlueX,ai_ml,1098330000.0,2018,Berlin,Germany,"Battery Ventures, SOSV, Greylock Partners, Lux Capital, 500 Startups, General Catalyst, Techstars, Accel Partners, Kleiner Perkins, Coatue Management, Lightspeed Venture Partners, Union Square Ventures, NEA, Benchmark, Insight Partners",15,ipo,4061,21.6,94.3
+Ionco,biotech,278000.0,2024,Shanghai,China,"DST Global, NEA, True Ventures, Techstars",4,seed,19,20.6,18.9
+CrestMind,ai_ml,25442000.0,2012,Bristol,United Kingdom,"Greylock Partners, Plug and Play, Accel Partners, GV (Google Ventures), Sequoia Capital, SoftBank Vision Fund",6,series_a,11,66.4,30.5
+ForgeLogic,healthtech,4560000.0,2017,Mumbai,India,"GV (Google Ventures), Coatue Management, Bessemer Venture Partners",3,series_b,114,78.5,59.0
+CoreSense,saas,918000.0,2021,Denver,United States,"Accel Partners, Benchmark",2,seed,17,-19.5,17.4
+EcoSolutions,saas,27000.0,2015,Pune,India,"Y Combinator, Index Ventures, Greylock Partners",3,seed,2,45.3,26.7
+HyperStack,healthtech,11031000.0,2016,Bristol,United Kingdom,"DST Global, Coatue Management, Social Capital, Tiger Global, NEA",5,series_c,304,45.1,69.8
+Dawnly,fintech,57000.0,2023,Hyderabad,India,"Techstars, Ribbit Capital, SoftBank Vision Fund, Plug and Play",4,seed,15,53.2,19.2
+CrestUp,fintech,3158000.0,2014,Singapore,Singapore,"DST Global, General Catalyst, Sequoia Capital, 500 Startups",4,series_a,13,146.6,52.0
+BrightWorks,ai_ml,19000.0,2014,Pune,India,Greylock Partners,1,seed,6,62.8,6.3
+VertexSolutions,edtech,539000.0,2010,Delhi,India,"Accel Partners, 500 Startups, Kleiner Perkins",3,seed,11,97.5,12.4
+DeepSystems,healthtech,172623000.0,2020,Toronto,Canada,"Benchmark, Andreessen Horowitz, Ribbit Capital, 500 Startups",4,series_c,228,16.2,74.7
+EduSense,cleantech,923000.0,2020,Busan,South Korea,"Lux Capital, Bessemer Venture Partners, Insight Partners, General Catalyst, Plug and Play",5,series_a,26,54.4,34.9
+Byteio,fintech,42000.0,2014,Austin,United States,"General Catalyst, Coatue Management, Y Combinator",3,seed,7,72.8,15.3
+RelayNet,cleantech,150000.0,2016,Rio de Janeiro,Brazil,Lightspeed Venture Partners,1,seed,8,74.2,25.9
+EdgeAnalytics,healthtech,7954000.0,2015,Bangalore,India,"Spark Capital, Sequoia Capital, Insight Partners, Bessemer Venture Partners, Tiger Global",5,series_b,86,45.3,51.5
+OrbitBase,healthtech,14000.0,2021,Rotterdam,Netherlands,"Ribbit Capital, Benchmark",2,seed,8,-1.2,28.4
+DataSystems,fintech,513014000.0,2020,Lyon,France,"GV (Google Ventures), Khosla Ventures, Andreessen Horowitz, Index Ventures, DST Global",5,ipo,2652,85.9,89.8
+Neoco,ai_ml,168000.0,2019,Hamburg,Germany,"Spark Capital, Accel Partners, DST Global, Index Ventures",4,seed,18,60.2,20.6
+EduAnalytics,biotech,1449628000.0,2011,London,United Kingdom,"SoftBank Vision Fund, Lightspeed Venture Partners, Bessemer Venture Partners, Tiger Global, Techstars, Khosla Ventures, Benchmark, DST Global, Greylock Partners",9,ipo,1419,44.1,95.8
+AeroForge,ai_ml,143000.0,2014,Bristol,United Kingdom,"SoftBank Vision Fund, Insight Partners, First Round Capital",3,seed,6,75.6,7.0
+ForgeLabs,biotech,2891000.0,2018,Singapore,Singapore,"True Ventures, 500 Startups",2,series_a,32,22.4,29.9
+SwiftSense,fintech,530000.0,2015,Pune,India,"True Ventures, Plug and Play, Tiger Global",3,seed,8,-10.9,24.4
+ArcGo,fintech,694000.0,2020,Jerusalem,Israel,NEA,1,seed,11,31.3,10.5
+ScoutStack,saas,4637000.0,2018,Paris,France,"Y Combinator, Khosla Ventures, Insight Partners, Founders Fund",4,series_a,11,170.9,33.3
+OrbitLabs,fintech,28000.0,2014,Shenzhen,China,Coatue Management,1,seed,13,60.1,15.6
+WaveTech,fintech,788000.0,2017,Atlanta,United States,"Techstars, Spark Capital, Battery Ventures, General Catalyst",4,seed,14,107.5,16.2
+PrimeOS,ai_ml,15965000.0,2017,Tel Aviv,Israel,"Union Square Ventures, SoftBank Vision Fund, Accel Partners, Founders Fund, Plug and Play, Sequoia Capital, Insight Partners, First Round Capital, 500 Startups, Kleiner Perkins",10,series_c,248,72.5,69.5
+RedLabs,fintech,12185000.0,2014,Los Angeles,United States,"Founders Fund, First Round Capital, GV (Google Ventures), Tiger Global",4,series_b,120,60.6,57.4
+QuantumFlow,fintech,32578000.0,2014,Waterloo,Canada,"Ribbit Capital, SoftBank Vision Fund, DST Global, Insight Partners, Battery Ventures, True Ventures, Kleiner Perkins, Social Capital, Accel Partners",9,series_c,144,-0.0,68.1
+GreenSolutions,healthtech,20319000.0,2016,Atlanta,United States,"Bessemer Venture Partners, NEA, Lux Capital, Benchmark, Andreessen Horowitz",5,series_c,251,134.5,75.0
+AtlasAnalytics,saas,90000.0,2017,Melbourne,Australia,"Accel Partners, SoftBank Vision Fund, Kleiner Perkins",3,series_a,56,-10.7,22.6
+HyperNet,fintech,14715000.0,2021,Seattle,United States,"Bessemer Venture Partners, 500 Startups, Social Capital, Accel Partners, Andreessen Horowitz, Kleiner Perkins, Index Ventures, Lux Capital",8,series_b,73,15.2,70.2
+GreenSystems,ai_ml,527000.0,2015,Pune,India,"Kleiner Perkins, Battery Ventures, GV (Google Ventures), General Catalyst",4,series_a,33,3.1,33.0
+VertexSense,edtech,8238000.0,2022,Bangalore,India,"500 Startups, Sequoia Capital, SOSV, General Catalyst, Index Ventures, Union Square Ventures",6,series_a,17,-0.2,33.0
+ZenSystems,fintech,198000.0,2014,Osaka,Japan,Spark Capital,1,seed,16,37.3,19.6
+PixelSpace,ai_ml,3038000.0,2019,London,United Kingdom,"Battery Ventures, Spark Capital, SoftBank Vision Fund, NEA",4,series_a,25,2.5,38.9
+ForgeTech,biotech,20000.0,2022,Atlanta,United States,Lux Capital,1,seed,9,20.9,16.2
+Terraio,ai_ml,4544000.0,2020,Bangalore,India,"First Round Capital, Union Square Ventures, True Ventures, Y Combinator, Plug and Play",5,series_a,10,47.9,35.0

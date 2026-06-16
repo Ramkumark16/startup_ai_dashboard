@@ -1,0 +1,38 @@
+# Core Backend
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+sqlalchemy==2.0.30
+
+# Data Processing
+pandas==2.2.2
+numpy==1.26.4
+
+# ML
+scikit-learn==1.5.0
+joblib==1.4.2
+
+# NLP (lightweight - VADER)
+vaderSentiment==3.3.2
+
+# Forecasting (stats-based fallback, no Prophet)
+statsmodels==0.14.2
+scipy==1.13.1
+
+# Web Scraping
+beautifulsoup4==4.12.3
+requests==2.32.2
+lxml==5.2.2
+fake-useragent==1.5.1
+
+# Scheduling
+apscheduler==3.10.4
+
+# Frontend
+streamlit==1.35.0
+plotly==5.22.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.27.0
+tenacity==8.3.0

@@ -1,0 +1,201 @@
+vc_firm,sector,year,quarter,investment_amount,deal_type
+Benchmark,biotech,2017,Q1,47031000.0,Co-Lead
+Andreessen Horowitz,fintech,2016,Q3,37935000.0,Lead
+Sequoia Capital,biotech,2015,Q4,1610000.0,Participant
+Battery Ventures,edtech,2016,Q4,2739000.0,Co-Lead
+Index Ventures,healthtech,2019,Q4,40068000.0,Participant
+Lightspeed Venture Partners,saas,2020,Q3,15860000.0,Co-Lead
+Y Combinator,saas,2023,Q4,7202000.0,Co-Lead
+Insight Partners,biotech,2017,Q1,2440000.0,Follow-on
+GV (Google Ventures),biotech,2019,Q3,336736000.0,Lead
+Index Ventures,ai_ml,2021,Q4,1332000.0,Lead
+SoftBank Vision Fund,ecommerce,2024,Q3,2213000.0,Participant
+Andreessen Horowitz,ai_ml,2020,Q2,13438000.0,Lead
+NEA,biotech,2018,Q4,9291000.0,Participant
+Accel Partners,ai_ml,2018,Q4,44188000.0,Participant
+Lightspeed Venture Partners,saas,2022,Q3,2788000.0,Lead
+Lightspeed Venture Partners,saas,2018,Q1,29276000.0,Participant
+Khosla Ventures,cleantech,2015,Q2,1473000.0,Lead
+General Catalyst,saas,2016,Q1,11986000.0,Follow-on
+Andreessen Horowitz,ai_ml,2019,Q3,17374000.0,Co-Lead
+GV (Google Ventures),ai_ml,2018,Q4,27396000.0,Co-Lead
+Lightspeed Venture Partners,cleantech,2019,Q1,2532000.0,Co-Lead
+Benchmark,cleantech,2023,Q3,17713000.0,Lead
+Lightspeed Venture Partners,fintech,2022,Q3,3543000.0,Participant
+Index Ventures,cleantech,2016,Q4,2263000.0,Follow-on
+Andreessen Horowitz,ai_ml,2016,Q1,25865000.0,Lead
+Y Combinator,healthtech,2024,Q4,437880000.0,Lead
+Greylock Partners,biotech,2022,Q2,65996000.0,Co-Lead
+Benchmark,healthtech,2022,Q2,13530000.0,Follow-on
+Greylock Partners,ai_ml,2018,Q4,1137000.0,Co-Lead
+Tiger Global,edtech,2020,Q1,5397000.0,Follow-on
+Bessemer Venture Partners,healthtech,2020,Q2,30548000.0,Lead
+Y Combinator,healthtech,2019,Q4,32422000.0,Lead
+Y Combinator,cleantech,2016,Q4,1343000.0,Co-Lead
+Insight Partners,fintech,2020,Q1,4984000.0,Lead
+Accel Partners,ai_ml,2016,Q4,20829000.0,Co-Lead
+Lightspeed Venture Partners,cleantech,2024,Q1,5268000.0,Lead
+General Catalyst,cleantech,2024,Q3,1908000.0,Participant
+Index Ventures,ecommerce,2023,Q2,23244000.0,Participant
+Greylock Partners,biotech,2022,Q3,6206000.0,Co-Lead
+Khosla Ventures,saas,2015,Q4,129000.0,Lead
+Founders Fund,ecommerce,2020,Q1,24118000.0,Co-Lead
+Coatue Management,ecommerce,2022,Q4,2309000.0,Co-Lead
+Andreessen Horowitz,fintech,2019,Q2,84156000.0,Co-Lead
+DST Global,biotech,2018,Q2,19537000.0,Lead
+Bessemer Venture Partners,saas,2018,Q2,62645000.0,Lead
+NEA,cleantech,2015,Q3,1630000.0,Participant
+GV (Google Ventures),healthtech,2018,Q1,1264000.0,Participant
+Greylock Partners,saas,2015,Q1,8687000.0,Lead
+SoftBank Vision Fund,ecommerce,2024,Q2,25520000.0,Follow-on
+Index Ventures,cleantech,2016,Q3,3623000.0,Participant
+DST Global,saas,2018,Q1,13104000.0,Co-Lead
+NEA,edtech,2018,Q3,5270000.0,Co-Lead
+Sequoia Capital,biotech,2017,Q4,12114000.0,Lead
+Sequoia Capital,biotech,2018,Q4,2459000.0,Lead
+Khosla Ventures,fintech,2020,Q3,7203000.0,Co-Lead
+Benchmark,cleantech,2023,Q1,4043000.0,Lead
+Andreessen Horowitz,fintech,2016,Q4,37315000.0,Lead
+DST Global,cleantech,2016,Q3,1058000.0,Lead
+Andreessen Horowitz,cleantech,2023,Q1,16122000.0,Co-Lead
+Founders Fund,ecommerce,2024,Q4,10843000.0,Lead
+Y Combinator,ecommerce,2015,Q1,11300000.0,Participant
+SoftBank Vision Fund,ecommerce,2020,Q3,8248000.0,Lead
+Index Ventures,ai_ml,2016,Q4,4181000.0,Co-Lead
+General Catalyst,fintech,2017,Q4,27973000.0,Co-Lead
+Bessemer Venture Partners,ai_ml,2017,Q4,298777000.0,Lead
+Benchmark,edtech,2022,Q1,69899000.0,Co-Lead
+General Catalyst,healthtech,2015,Q3,9290000.0,Lead
+Sequoia Capital,cleantech,2022,Q3,751768000.0,Lead
+Lightspeed Venture Partners,ecommerce,2023,Q1,16887000.0,Co-Lead
+DST Global,ai_ml,2024,Q4,9386000.0,Participant
+Sequoia Capital,saas,2019,Q4,6662000.0,Co-Lead
+DST Global,edtech,2024,Q3,29212000.0,Follow-on
+Index Ventures,ecommerce,2022,Q1,588000.0,Co-Lead
+Index Ventures,biotech,2021,Q4,6802000.0,Participant
+Andreessen Horowitz,cleantech,2022,Q3,2621000.0,Co-Lead
+Bessemer Venture Partners,edtech,2019,Q2,53856000.0,Participant
+Index Ventures,ecommerce,2024,Q4,16205000.0,Lead
+General Catalyst,saas,2020,Q2,101090000.0,Follow-on
+Sequoia Capital,biotech,2024,Q1,3306000.0,Participant
+SoftBank Vision Fund,ai_ml,2019,Q3,22224000.0,Lead
+Y Combinator,cleantech,2017,Q1,484000.0,Co-Lead
+General Catalyst,fintech,2021,Q1,2126000.0,Lead
+Khosla Ventures,cleantech,2021,Q2,5483000.0,Participant
+Sequoia Capital,ai_ml,2023,Q1,2202000.0,Participant
+Lightspeed Venture Partners,ecommerce,2021,Q1,4811000.0,Co-Lead
+Battery Ventures,ecommerce,2020,Q1,4358000.0,Co-Lead
+Coatue Management,ai_ml,2020,Q2,11003000.0,Co-Lead
+Bessemer Venture Partners,edtech,2024,Q2,20012000.0,Co-Lead
+Index Ventures,ai_ml,2024,Q3,3864000.0,Follow-on
+GV (Google Ventures),biotech,2022,Q3,39280000.0,Co-Lead
+Index Ventures,saas,2016,Q3,3228000.0,Lead
+Bessemer Venture Partners,ai_ml,2023,Q2,906000.0,Co-Lead
+DST Global,fintech,2022,Q4,4866000.0,Lead
+Founders Fund,cleantech,2015,Q3,24403000.0,Lead
+Greylock Partners,fintech,2024,Q4,5599000.0,Participant
+General Catalyst,ecommerce,2019,Q3,50480000.0,Lead
+NEA,cleantech,2021,Q3,303000.0,Co-Lead
+Khosla Ventures,ai_ml,2017,Q4,3673000.0,Co-Lead
+SoftBank Vision Fund,cleantech,2015,Q2,29056000.0,Lead
+Greylock Partners,ai_ml,2022,Q2,1961000.0,Lead
+Greylock Partners,healthtech,2020,Q1,62442000.0,Participant
+Founders Fund,fintech,2016,Q3,30841000.0,Co-Lead
+Index Ventures,fintech,2021,Q1,13866000.0,Follow-on
+Andreessen Horowitz,fintech,2024,Q4,2057000.0,Lead
+Andreessen Horowitz,cleantech,2021,Q4,56021000.0,Co-Lead
+Index Ventures,ecommerce,2022,Q2,467000.0,Participant
+Benchmark,cleantech,2016,Q2,15867000.0,Follow-on
+Battery Ventures,ai_ml,2018,Q2,13665000.0,Follow-on
+Founders Fund,biotech,2018,Q4,26504000.0,Co-Lead
+Insight Partners,ecommerce,2023,Q2,7663000.0,Participant
+Benchmark,ecommerce,2017,Q4,2391000.0,Follow-on
+NEA,fintech,2016,Q2,206329000.0,Follow-on
+Accel Partners,edtech,2017,Q4,1590000.0,Lead
+Bessemer Venture Partners,fintech,2020,Q1,86898000.0,Lead
+SoftBank Vision Fund,healthtech,2020,Q2,8510000.0,Follow-on
+Coatue Management,cleantech,2016,Q3,21878000.0,Co-Lead
+Khosla Ventures,ecommerce,2018,Q3,792000.0,Follow-on
+General Catalyst,fintech,2024,Q1,2462000.0,Lead
+Greylock Partners,fintech,2015,Q4,11398000.0,Follow-on
+Andreessen Horowitz,saas,2020,Q1,98234000.0,Co-Lead
+NEA,ai_ml,2017,Q4,14308000.0,Follow-on
+DST Global,biotech,2019,Q4,30541000.0,Participant
+Benchmark,saas,2019,Q4,79334000.0,Lead
+NEA,ai_ml,2015,Q1,10024000.0,Participant
+Tiger Global,cleantech,2019,Q4,6252000.0,Co-Lead
+GV (Google Ventures),ecommerce,2019,Q2,225371000.0,Lead
+Benchmark,edtech,2015,Q3,57133000.0,Participant
+General Catalyst,edtech,2017,Q1,3094000.0,Follow-on
+Bessemer Venture Partners,biotech,2015,Q4,5311000.0,Lead
+SoftBank Vision Fund,ecommerce,2020,Q1,73146000.0,Follow-on
+Battery Ventures,healthtech,2017,Q3,9162000.0,Lead
+Andreessen Horowitz,fintech,2017,Q3,8156000.0,Lead
+Bessemer Venture Partners,ai_ml,2018,Q3,1736000.0,Lead
+Lightspeed Venture Partners,biotech,2019,Q3,20848000.0,Follow-on
+Battery Ventures,edtech,2015,Q1,3666000.0,Lead
+NEA,biotech,2019,Q4,5273000.0,Co-Lead
+SoftBank Vision Fund,edtech,2021,Q4,17870000.0,Co-Lead
+Lightspeed Venture Partners,edtech,2016,Q2,1059000.0,Participant
+Khosla Ventures,fintech,2024,Q4,400000.0,Co-Lead
+Insight Partners,biotech,2015,Q1,8673000.0,Co-Lead
+Y Combinator,ai_ml,2021,Q3,136000.0,Lead
+GV (Google Ventures),fintech,2015,Q4,822000.0,Co-Lead
+Founders Fund,cleantech,2019,Q4,7768000.0,Participant
+Tiger Global,biotech,2016,Q1,2738000.0,Participant
+Andreessen Horowitz,saas,2022,Q3,36283000.0,Lead
+Benchmark,ai_ml,2018,Q1,11198000.0,Participant
+DST Global,ecommerce,2021,Q3,17048000.0,Participant
+Sequoia Capital,healthtech,2020,Q1,1201000.0,Follow-on
+Andreessen Horowitz,saas,2019,Q4,1983000.0,Lead
+Greylock Partners,fintech,2017,Q3,22039000.0,Lead
+Battery Ventures,cleantech,2023,Q3,5462000.0,Co-Lead
+Sequoia Capital,saas,2023,Q4,6917000.0,Lead
+SoftBank Vision Fund,cleantech,2018,Q1,3233000.0,Co-Lead
+Index Ventures,fintech,2020,Q4,2722000.0,Co-Lead
+Andreessen Horowitz,edtech,2024,Q4,2631000.0,Co-Lead
+Insight Partners,biotech,2023,Q1,30135000.0,Participant
+Battery Ventures,ecommerce,2016,Q2,51748000.0,Co-Lead
+GV (Google Ventures),biotech,2019,Q1,13954000.0,Follow-on
+Tiger Global,ecommerce,2020,Q1,8610000.0,Participant
+Andreessen Horowitz,cleantech,2020,Q3,9281000.0,Lead
+Battery Ventures,saas,2020,Q4,3600000.0,Follow-on
+Khosla Ventures,ecommerce,2021,Q2,5027000.0,Co-Lead
+Founders Fund,cleantech,2021,Q3,30041000.0,Lead
+Greylock Partners,edtech,2022,Q2,35834000.0,Lead
+Y Combinator,saas,2021,Q2,417000.0,Lead
+SoftBank Vision Fund,cleantech,2020,Q3,6972000.0,Co-Lead
+DST Global,edtech,2018,Q1,10261000.0,Lead
+Benchmark,fintech,2017,Q4,29544000.0,Participant
+Battery Ventures,ai_ml,2017,Q1,4958000.0,Co-Lead
+Sequoia Capital,ai_ml,2018,Q4,85851000.0,Participant
+Y Combinator,healthtech,2020,Q1,1322000.0,Co-Lead
+NEA,fintech,2024,Q4,69007000.0,Participant
+Sequoia Capital,healthtech,2020,Q2,6570000.0,Lead
+Greylock Partners,ai_ml,2020,Q4,25349000.0,Lead
+Coatue Management,fintech,2024,Q4,86491000.0,Co-Lead
+Sequoia Capital,ecommerce,2016,Q3,58149000.0,Participant
+Lightspeed Venture Partners,edtech,2023,Q1,7887000.0,Participant
+Insight Partners,healthtech,2020,Q1,24743000.0,Follow-on
+Insight Partners,ai_ml,2021,Q2,33014000.0,Participant
+Khosla Ventures,healthtech,2017,Q3,15073000.0,Lead
+Index Ventures,cleantech,2019,Q3,20329000.0,Participant
+Benchmark,ecommerce,2016,Q3,19218000.0,Co-Lead
+Accel Partners,saas,2017,Q3,44409000.0,Participant
+DST Global,healthtech,2022,Q2,2585000.0,Co-Lead
+Bessemer Venture Partners,edtech,2018,Q2,101080000.0,Follow-on
+Y Combinator,cleantech,2019,Q2,71974000.0,Co-Lead
+GV (Google Ventures),cleantech,2020,Q3,6485000.0,Lead
+Tiger Global,biotech,2021,Q3,13953000.0,Participant
+Bessemer Venture Partners,healthtech,2019,Q4,53936000.0,Co-Lead
+GV (Google Ventures),healthtech,2019,Q4,42347000.0,Participant
+Benchmark,biotech,2019,Q4,4905000.0,Co-Lead
+Insight Partners,healthtech,2015,Q2,8390000.0,Co-Lead
+SoftBank Vision Fund,fintech,2022,Q4,1016000.0,Lead
+Benchmark,fintech,2019,Q1,944000.0,Participant
+Khosla Ventures,saas,2018,Q4,25173000.0,Co-Lead
+Founders Fund,cleantech,2022,Q1,1752000.0,Co-Lead
+DST Global,biotech,2019,Q2,21835000.0,Co-Lead
+Sequoia Capital,fintech,2016,Q1,3142000.0,Co-Lead
+Andreessen Horowitz,edtech,2017,Q2,4932000.0,Follow-on
+Accel Partners,edtech,2019,Q1,35432000.0,Lead

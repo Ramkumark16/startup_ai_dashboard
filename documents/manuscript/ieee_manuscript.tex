@@ -1,0 +1,162 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{cite}
+
+\newcommand{\figslot}[2]{%
+  \begin{figure}[t]
+    \centering
+    \fbox{\parbox[c][#1][c]{0.92\linewidth}{\centering #2}}%
+  \end{figure}
+}
+
+\begin{document}
+
+\title{AI Startup Ecosystem Intelligence Dashboard: An Integrated Platform for Analytics, Prediction, NLP, and Forecasting}
+
+% Compact two-row author block (3 authors on first row, 2 on second)
+\author{%
+\fontsize{7}{8}\selectfont
+\begin{tabular}{@{}ccc@{}}
+\begin{tabular}{c}
+\textbf{Dr. Raja L.}\\
+Department of Artificial Intelligence and Data Science\\
+Sri Eshwar College of Engineering\\
+raja.lece@sece.ac.in
+\end{tabular}
+&
+\begin{tabular}{c}
+\textbf{Rahgul S. A.}\\
+Department of Artificial Intelligence and Data Science\\
+Sri Eshwar College of Engineering\\
+rahgul.sa2023ai-ds@sece.ac.in
+\end{tabular}
+&
+\begin{tabular}{c}
+\textbf{Ram Kumar K.}\\
+Department of Artificial Intelligence and Data Science\\
+Sri Eshwar College of Engineering\\
+ramkumar.k2023ai-ds@sece.ac.in
+\end{tabular}\\[-2pt]
+% space reserved for manuscript figures (adjust height as needed)
+\\[-2pt]\multicolumn{3}{c}{\rule{0pt}{10mm}}\\
+\begin{tabular}{c}
+\textbf{Naveen Kumar R.}\\
+Department of Artificial Intelligence and Data Science\\
+Sri Eshwar College of Engineering\\
+naveenkumar.r2023aids@sece.ac.in
+\end{tabular}
+&
+\begin{tabular}{c}
+\textbf{Naviya Dharshini A. S.}\\
+Department of Artificial Intelligence and Data Science\\
+Sri Eshwar College of Engineering\\
+naviyadharshini.as2023ai-ds@sece.ac.in
+\end{tabular}
+&
+\end{tabular}%
+}
+
+\maketitle
+
+\begin{abstract}
+This paper presents an integrated AI Startup Ecosystem Intelligence Dashboard that unifies descriptive analytics, machine-learning prediction, natural-language pitch analysis, and sector-level forecasting into a single deployable platform. Implemented with a FastAPI backend and a Streamlit frontend, the system emphasizes fault-tolerant ingestion (web scraping with CSV and synthetic fallbacks), interpretable ML outputs (feature-weight explanations and recommendations), lightweight offline NLP, and confidence-banded forecasting. The platform is modular, containerized, and designed for practical use by analysts, founders, and decision-makers. Implementation artifacts include service modules, API routers, and multi-page Streamlit UI (see repository for source files).
+\end{abstract}
+
+\begin{IEEEkeywords}
+startup analytics, funding intelligence, machine learning prediction, NLP pitch analysis, sector forecasting, FastAPI, Streamlit
+\end{IEEEkeywords}
+
+\section{Introduction}
+Startup datasets are often fragmented across sources and tools, which hinders reproducible analyzes and rapid decision-making. We address this problem by consolidating ingestion, exploratory analytics, predictive modeling, textual pitch analysis, and time-series forecasting into one system. The result is a platform that supports both exploratory workflows and model-driven reasoning within the same environment; core implementation files include \texttt{backend/main.py} and \texttt{frontend/app.py} in the project repository \cite{startuprepo}.
+
+\section{Related Work}
+Existing approaches typically separate analytics, modeling, and reporting into different systems or one-off notebooks. Our work integrates these functions and emphasizes reliable operation using light-weight, well-established components (FastAPI, Streamlit, scikit-learn, VADER, statsmodels) \cite{fastapi,streamlit,pedregosa2011scikit,hutto2014vader,statsmodels}.
+
+\section{Methods}
+This section describes the implemented methods and how they map to the codebase.
+
+\subsection{Data Collection and Reliability}
+Data ingestion is implemented in a modular \texttt{DataService} that attempts live scraping of configured targets (e.g., Y Combinator, TechCrunch). Scraping uses polite request headers, retry logic, HTML parsing with BeautifulSoup, and parser-specific extraction routines. If scraping fails or returns sparse data, the system falls back to loading CSVs from \texttt{data/startup_funding.csv} or generating synthetic records with realistic distributions. Deduplication and normalization steps ensure consistent schemas. See \texttt{backend/services/data_service.py} for details \cite{beautifulsoup,startuprepo}.
+
+\subsection{Prediction Pipeline}
+The ML pipeline (\texttt{MLService}) uses a scikit-learn pipeline with standard scaling and a GradientBoostingClassifier as the core model. Features include company age, log funding amount, investor counts, sector and stage encodings, team size, and revenue growth. If a persisted model is not found, the service auto-trains on synthetic data and persists the model to \texttt{models/success_model.joblib}. The API exposes a POST route returning a success probability, a coarse risk category, a feature-importance breakdown, and a short recommendation \cite{pedregosa2011scikit,friedman2001greedy}.
+
+\subsection{NLP Pitch Analysis}
+Pitch analysis is implemented in a lightweight, offline-first \texttt{NLPService}. The service uses VADER for sentiment when available and falls back to a rule-based lexical approach otherwise. We extract keywords using frequency and IDF-style scoring, compute an innovation score based on a weighted innovation vocabulary and text complexity, and provide readability estimates and concise textual explanations. See \texttt{backend/services/nlp_service.py} \cite{hutto2014vader}.
+
+\subsection{Sector Forecasting}
+Sector forecasts aggregate yearly funding totals and apply Exponential Smoothing (Holt-Winters style) when sufficient history exists. When data is sparse or statsmodels is unavailable, the system uses polynomial/linear extrapolation with approximate confidence bands computed from residuals. The forecast API returns historical points, per-year forecasts with lower/upper bounds, a projected growth percentage, and a trend label. Implementation lives in \texttt{backend/services/forecast_service.py} \cite{statsmodels}.
+
+\subsection{System Integration and Deployment}
+Services are initialized at FastAPI application lifespan start to ensure readiness and optional scheduler-based refresh logic is started at initialization. The front-end Streamlit app communicates with the backend over HTTP; both services are containerized through a single Dockerfile and a \texttt{docker-compose.yml} for local or cloud deployment. See \texttt{Dockerfile} and \texttt{docker-compose.yml} \cite{docker,startuprepo}.
+
+\section{Results}
+This section lists recommended empirical evaluations, suggested figures, and captions to include in a full submission. The codebase provides the endpoints and artifacts necessary to reproduce these figures.
+
+\subsection{Suggested Figures and Captions}
+\figslot{1.65in}{\textbf{Figure 1 slot}\\System architecture: Streamlit frontend communicates with a FastAPI backend that initializes modular services (DataService, MLService, NLPService, ForecastService).}
+
+\figslot{1.50in}{\textbf{Figure 2 slot}\\Yearly funding trends aggregated across startups and aligned with the analytics endpoint.}
+
+\figslot{1.50in}{\textbf{Figure 3 slot}\\Prediction diagnostics, including feature importance and calibration or reliability behavior.}
+
+\figslot{1.50in}{\textbf{Figure 4 slot}\\NLP output example showing sentiment, extracted keywords, innovation score, and explanation text.}
+
+\figslot{1.50in}{\textbf{Figure 5 slot}\\Sector-level forecast with historical funding, projected values, and confidence bands.}
+
+\subsection{Quantitative Validation (recommended)}
+We recommend the following validations, which the repository supports through its APIs and saved artifacts:
+\begin{itemize}
+  \item Model performance: report accuracy, precision/recall, and calibration on a holdout labeled dataset; show SHAP or feature-importance-based explanations for representative samples.
+  \item Forecast evaluation: perform backtesting on historical sector series; report RMSE and coverage of confidence bands.
+  \item NLP stability: evaluate keyword extraction consistency and correlate innovation scores with external measures (e.g., patent counts or product milestones) if available.
+\end{itemize}
+
+\section{Discussion}
+The platform's integration reduces analytical friction by centralizing multiple capabilities in a single reproducible deployment. Limitations include reliance on public scraped sources and synthetic training data; future work should incorporate labeled outcome datasets, model registries, and governance features (RBAC, audit logging).
+
+\section{Conclusion}
+We present a practical, modular system for startup ecosystem intelligence that combines descriptive analytics, ML-based predictions, NLP pitch analysis, and forecasting. The repository includes service implementations, API routers, and a multi-page Streamlit UI to facilitate real-world usage and reproducible experimentation \cite{startuprepo}.
+
+\section*{Acknowledgments}
+We thank contributors and early testers. Implementation references for libraries and components are listed in the bibliography.
+
+\begin{thebibliography}{99}
+
+\bibitem{startuprepo}
+AI Startup Ecosystem Intelligence Dashboard (code), 2024. [Online]. Available: \url{https://example.com/}
+
+\bibitem{fastapi}
+S. Ram\'irez, "FastAPI," 2018. [Online]. Available: \url{https://fastapi.tiangolo.com/}
+
+\bibitem{streamlit}
+Streamlit Inc., "Streamlit," 2019. [Online]. Available: \url{https://streamlit.io/}
+
+\bibitem{pedregosa2011scikit}
+F. Pedregosa et al., "Scikit-learn: Machine Learning in Python," \emph{Journal of Machine Learning Research}, vol. 12, pp. 2825--2830, 2011.
+
+\bibitem{hutto2014vader}
+C. J. Hutto and E. Gilbert, "VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text," in \emph{Proc. ICWSM}, 2014.
+
+\bibitem{friedman2001greedy}
+J. H. Friedman, "Greedy function approximation: a gradient boosting machine," \emph{The Annals of Statistics}, vol. 29, no. 5, pp. 1189--1232, 2001.
+
+\bibitem{statsmodels}
+Statsmodels Developers, "statsmodels: Econometric and statistical modeling with Python," 2010. [Online]. Available: \url{https://www.statsmodels.org/}
+
+\bibitem{beautifulsoup}
+L. Richardson, "Beautiful Soup," 2004. [Online]. Available: \url{https://www.crummy.com/software/BeautifulSoup/}
+
+\bibitem{docker}
+Docker Inc., "Docker," 2013. [Online]. Available: \url{https://www.docker.com/}
+
+\bibitem{python}
+Python Software Foundation, "Python Language Reference," 2024. [Online]. Available: \url{https://www.python.org/}
+
+\end{thebibliography}
+
+\end{document}
